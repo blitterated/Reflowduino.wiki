@@ -5,8 +5,17 @@
 
 [[Assembly]]
 
+# Reflow Oven Tutorial
+[[Parts]]
+
+[[Retrofitting]]
+
+[[Testing]]
+
 # Software
 [[Arduino IDE Setup]]
+
+[[Android App Demo]]
 
 [[Reflowduino Demo]]
 
@@ -17,10 +26,3 @@
 [[Relay Test]]
 
 [[Buzzer Test]]
-
-# Reflow Oven Tutorial
-[[Parts]]
-
-[[Retrofitting]]
-
-[[Testing]]
