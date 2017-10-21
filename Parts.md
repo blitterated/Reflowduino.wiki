@@ -1,4 +1,3 @@
-# Parts & Intro
 To summarize, you will need the following parts:
 - Reflowduino Pro OR Reflowduino Basic + solid-state relay
 - Toaster Oven
