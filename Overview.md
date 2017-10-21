@@ -1,10 +1,10 @@
-# Overview
+## Overview
 The Reflowduino is an all-in-one Arduino-compatible controller board that can easily transform a toaster oven into a reflow oven for much less the price! It sports a versatile ATmega32u4 microprocessor with a ubiquitous micro USB programming interface, an integrated MAX31855 K-type thermocouple interface with noise filtering, Bluetooth Low Energy (BLE 4.0) for easy pairing with a mobile device, LiPo battery charging and status indication, an optional solid-state relay, and buzzer for playing your favorite Star Wars theme song.
 Better yet, all of this is completely open-source for all to enjoy, including EAGLE PCB files, Arduino IDE example code, sample Android app for Bluetooth control, and a full tutorial on how to modify a toaster oven to start cookin’!
 
 Order your own Reflowduino [here](https://www.botletics.com/products/reflowduino)!
 
-# Tech Specs
+## Tech Specs
 The Reflowduino comes in two varieties, the Reflowduino Basic which doesn’t include a solid-state relay (think Arduino Uno form factor), and Reflowduino Pro, which has a solid-state relay already mounted on-board. Below are some quick technical specifications for the Reflowduino:
 - **ATmega32u4:** This nifty little microcontroller is the same powerful brains of the well-known Arduino Leonardo with USB-to-serial conversion all handled inside the chip!
 - Micro USB Connector: A micro USB powers the board, charges a LiPo battery (if it's there), and can also be used to program the board.
@@ -17,7 +17,7 @@ The Reflowduino comes in two varieties, the Reflowduino Basic which doesn’t in
 - **Solid State Relay (Optional):** The Reflowduino Pro comes with a solid state relay rated at 25A/240VAC (max specs), which is all you should need since your outlet can only supply 15A before tripping (at least in the US). If you get the Reflowduino Basic you will need to purchase your own solid state relay, but no worries, the board has large, easy-to-solder pads that can be used to wire up the relay without tangling up the rest of your project! The board also has a solder jumper where you can cut the default 3.3V relay control line and bridge a new trace to the USB voltage (5V) in case your external relay input won't operate at 3.3V.
 - **Buzzer:** A piezo buzzer lets you know when dinner's ready, or you can program it to play lullabies!
 
-# Other Stuff
+## Other Stuff
 - **Arduino Compatibility:** The Reflowduino is fully Arduino-compatible and can be programmed using the Arduino IDE with a simple micro USB connection.
 - **Pinout and Headers:** The Reflowduino uses the familiar Arduino header layout as well as matching mounting holes (3.2mm holes). The pinouts are labeled the same as the Arduino Leonardo, except for the notable exception of the "VIN" pin, which isn't connected by default on the Reflowduino because the battery is only meant to be plugged in via the battery connector. However, there is a solder jumper to connect this pin to 3.3V which may be convenient for another sensor, etc. Also, the "5V" pin on the Reflowduino is the USB voltage (which should be around 5V).
 - **Customization:** Since the Reflowduino can be used like any other Arduino-compatible development board, you can add shields, sensors, LED's, displays, and more, and Bluetooth makes this especially versatile to interface with your phone or computer. Tinker away and be sure to share your cool projects with everyone!
