@@ -1,4 +1,4 @@
-To summarize, you will need the following parts:
+You will need the following parts to turn a toaster oven into a PCB reflow oven:
 - Reflowduino Pro OR Reflowduino Basic + solid-state relay
 - Toaster Oven
 - Smartphone or Bluetooth-enabled device. For now, the app is only for Android. Maybe you all can help me develop apps for other platforms!
