@@ -25,9 +25,6 @@ Please note that this app is only for Android! Sorry iOS users, an iOS version m
 The Reflowduino app was created using [Thunkable](https://thunkable.com/#/), an excellent, free graphical app-building environment. To modify the app you will need to set up an account with them then follow the instructions below to view or modify the Reflowduino app.
 
 - Once you have logged in to Thunkable you should see your dashboard (empty for now because you have no projects yet).
-
-[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Thunkable%20Screenshot%201.png]]
-
 - Download the [app .aia file](https://github.com/botletics/Reflowdiuno/blob/master/Mobile%20App/Android/Reflowduino.aia) and in Thunkable go to Apps -> "Upload app project (.aia) from my computer"
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Thunkable%20Screenshot%202.png]]
