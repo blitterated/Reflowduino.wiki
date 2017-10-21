@@ -1,5 +1,5 @@
 # Hardware
-[[Overview]]
+[[Home]]
 
 [[Pinouts]]
 
