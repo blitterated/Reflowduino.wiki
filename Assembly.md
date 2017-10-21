@@ -11,7 +11,7 @@ These are the standard female headers that you see on Arduino boards and many ot
 Stackable female headers are the same as the standard female headers above except with much longer pins. This enables them to stick out below the board so that another board with standard female headers can attach to the Reflowduino from below.
 
 ## Soldering
-If you're a complete newbie to soldering I would suggest going through [Adafruit's guide to excellent soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering?view=all).
+If you're a complete newbie to soldering I would suggest going through [Adafruit's Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering?view=all).
 
 Some people like to use tape or sticky tack to temporarily hold the headers in place, but personally I like to use this method, and it works for male and female headers of all sorts:
 - Insert the header into a set of holes on the board and rest the board against the header (or vice versa). By no means does it have to be exactly where it should be in the end
