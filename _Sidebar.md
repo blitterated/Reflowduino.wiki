@@ -6,7 +6,7 @@
 [[Assembly]]
 
 # Reflow Oven Tutorial
-[[Parts]]
+[[Preparation]]
 
 [[Tweaking the Oven]]
 
