@@ -27,7 +27,7 @@ The Reflowduino's ATmega32u4 runs on 3.3V logic, so make sure not to exceed 3.3V
 - **D12** - Digital
 - **D13** - Digital / PWM / Red "IO" LED
 - **A0 through A5** - These are digital pins but with analog input capability
-- **SCK/MISO/MOSI** - Hardware SPI pins used to communicate with MAX31855 and to program ATmega32u4
+- **SCK/MISO/MOSI** - Hardware SPI pins used to communicate with MAX31855 and to program the ATmega32u4
 
 ## Other Pins
 - **RESET** - This pin will reset both ATmega32u4 and the Bluetooth module when momentarily connected to GND and is the same as pressing the RESET button on the board
