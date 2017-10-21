@@ -5,8 +5,6 @@
 
 [[Assembly]]
 
-[[Power Management]]
-
 # Software
 [[Arduino IDE Setup]]
 
