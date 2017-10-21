@@ -6,7 +6,7 @@ To summarize, you will need the following parts:
 - Some scrap wire (wire size can vary depending on what you're using it for)
 
 You will also likely need the following tools:
-- Solding iron
+- Soldering iron
 - Solder (do I even need to mention?)
 - Heat shrink tubing (for covering solder joints). Remember, we’re dealing with dangerous mains voltages here!
 - Pliers
