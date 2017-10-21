@@ -10,7 +10,7 @@
 # Software
 [[Arduino IDE Setup]]
 
-## Demo Code
+## Demo
 [[Reflowduino Demo]]
 
 ## Functionality Tests
