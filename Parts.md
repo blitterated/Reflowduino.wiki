@@ -1,5 +1,5 @@
 You will need the following parts to turn a toaster oven into a PCB reflow oven:
-- Reflowduino Pro OR Reflowduino Basic + solid-state relay
+- Reflowduino Pro OR Reflowduino Basic + relay
 - Toaster Oven
 - Smartphone or Bluetooth-enabled device. For now, the app is only for Android. Maybe you all can help me develop apps for other platforms!
 - Some scrap wire (wire size can vary depending on what you're using it for)
@@ -16,7 +16,9 @@ Below is a description of each item in more detail.
 The easiest way to get started is to use the Reflowduino Pro since it comes with a solid-state relay already mounted, which means the only wiring you need to worry about are two output wires of the relay. However, if you want more flexibility in physical mounting or want a beefier relay you can choose your own and use a Reflowduino Basic instead.
 
 ## Solid-State Relay
-The Reflowduino Pro is equipped with a solid-state relay that operates within a control voltage range of 3-15VDC and can handle up to 25A with proper forced convection cooling. Normally it can handle 10A continuously without any cooling method, which should be adequate for most toaster ovens. If you’re simply happy with this you may skip this section, but feel free to read it to enlarge your noggin!
+The Reflowduino Pro is equipped with a solid-state relay that operates within a control voltage range of 3-15VDC and can handle up to 25A with proper forced convection cooling. Normally it can handle 10A at 240VAC (or 20V at 120VAC) continuously, which is enough for any appliance in the US since the breakers trip at 15A. If you’re simply happy with this you may skip this section, but feel free to read it to enlarge your noggin!
+
+If you have a Reflowduino Basic and want to interface it with a relay, a good option is [this IoT enclosed relay module](https://www.amazon.com/Iot-Relay-Enclosed-High-power-Raspberry/dp/B00WV7GMA2/ref=sr_1_2?s=electronics&ie=UTF8&qid=1508611825&sr=1-2&keywords=iot+relay) which allows you to simply connect the "RLY+" and "RLY-" pins on the Reflowduino to the control pins on the relay module via the provided screw terminals. However, please note that this module isn't a solid-state relay so it may make clicking sounds every time it switches and is not suitable for fast switching, but you won't need fast switching for a reflow oven due to "thermal inertia" of the resistive heating elements.
 
 ### Control Voltage
 If you are selecting your own Solid-State Relay (SSR) you will need to make sure that it can be controlled at low voltages since the Reflowduino operates at 3.3V, especially since most large relays that control mains power (120V/240VAC) don’t operate at low control voltages, especially 3.3V. However, as mentioned in the product overview tutorial you have the option of cutting a trace and soldering a jumper to select 5V instead of 3.3V to control the relay, but you will need to plug in the Reflowduino via micro USB since a LiPo battery alone won’t be sufficient.
