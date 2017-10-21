@@ -21,7 +21,7 @@
 [[Buzzer Test]]
 
 # Reflow Oven Tutorial
-[[Parts & Intro]]
+[[Parts]]
 
 [[Retrofitting]]
 
