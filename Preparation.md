@@ -20,6 +20,9 @@ The easiest way to get started is to use the Reflowduino Pro since it comes with
 
 ### Thermocouple
 The thermocouple measures the temperature inside the oven (yes, very hot!) and needs to be a K-type thermocouple.
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Thermocouple%20Picture.jpg]]
+
 - Loosen the screw terminal on the Reflowduino board with a small screwdriver
 - Slightly peel back the outer insulation of the thermocouple covering the insulation of the two individual wires. You should then be able to see 
 - Take note of the polarity written next to the screw terminal (red and yellow)
