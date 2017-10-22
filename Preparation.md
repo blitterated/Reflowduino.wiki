@@ -68,3 +68,11 @@ In order to properly reflow your PCB, the temperature must follow a certain prof
 Lead-free solder paste thermal profile (according to [Central Semiconductor Corp](https://www.centralsemi.com/content/product/leadfree/solderprofile.php))
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Lead-Free%20Thermal%20Profile.JPG]]
+
+This is typically summarized into four phases:
+- Preheat (from room temperature to a set point, around 150*C)
+- Soak ("soaking" at the preheat temperature but increasing slowly to the reflow temperature)
+- Reflow (a short period in which the temperature reaches the reflow temperature and the magic happens!)
+- Cooldown (the period after reflow where it cools back down to a comfortable temperature)
+
+The Reflowduino Demo code controls the temperature by setting the maximum rates of increase/decrease in temperature for several phases of the reflow process as well as the target temperature values for each phase.
