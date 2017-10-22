@@ -54,9 +54,10 @@ When shopping for a toaster oven you will need to look for a few things:
 - **Small:** The smaller the oven, the more efficient and the more responsive to the control. Choose the right size for the kinds of PCB’s you will be making!
 - **Power rating:** Generally 1000W – 1500W should be good enough but it could depend on the configuration.
 
-Personally I used [this Hamilton Beach toaster oven](https://www.walmart.com/ip/Hamilton-Beach-Toaster-Oven-Model-31148/54056103) from Walmart which I bought for about $21 at the time.
+Personally I used [this 1100W Hamilton Beach toaster oven](https://www.walmart.com/ip/Hamilton-Beach-Toaster-Oven-Model-31148/54056103) from Walmart which I bought for about $21 at the time.
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Box%20Front.jpg]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Box%20Back.jpg]]
 
 #### Insulation
 Depending on how well your toaster oven performs you may want to consider retrofitting your oven with some thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). This will allow your toaster oven to heat up better and cool down more slowly, thus saving some energy. However, if your toaster oven works just fine without the insulation, I’d say just leave it!
