@@ -53,10 +53,26 @@ There are several user-configurable solder jumpers and traces on the Reflowduino
 
 ## LED's
 - **Power ON** - This green LED (labeled "ON" on the board) is on whenever the board is powered, whether via micro USB or LiPo battery (or both). If you really want to save energy on battery power you can de-solder the LED but be careful!
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/PWR%20LED%20No%20Batt.jpg]]
+
 - **User LED** - This red LED (labeled "IO") is connected to digital pin 13 and also pulses after the reset button is pressed to indicate that the bootloader is active
+
+[[]]
+
 - **Charging Done** - This green LED (labeled "DONE") turns on when a LiPo battery is plugged in and fully charged
+
+[[]]
+
 - **Bluetooth Connection** - This blue LED (labeled "BT") flashes on/off when the Bluetooth module is not connected. The LED turns solid when a connection is made
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/PWR%20BT%20LEDs%20No%20Batt.jpg]]
 
 ## Other Connections
 - **Screw Terminal** - The screw terminal is for the K-type thermocouple. If you peel back the outer insulation on the thermocouple wire slightly you should see the color of each wire (yellow or red). Secure these wires in the screw terminal according to the polarity shown on the board (red on top, yellow on the bottom)
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Screw%20Terminal%20Closeup.jpg]]
+
 - **Relay Control Pads** - On the right side of the board are two pads labeled "RLY+" and "RLY-". These are the control pins of the solid state relay on the Reflowduino Pro. If you have a Reflowduino Basic, these pins can be connected to the control pins of a relay with the proper polarity.
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Relay%20Pads%20Closeup.jpg]]
