@@ -8,7 +8,7 @@
 # Reflow Oven Tutorial
 [[Preparation]]
 
-[[Tweaking the Oven]]
+[[Wiring]]
 
 [[Testing]]
 
