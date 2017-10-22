@@ -32,6 +32,8 @@ The thermocouple measures the temperature inside the oven (yes, very hot!) and n
 ### Solid-State Relay
 The Reflowduino Pro is equipped with a solid-state relay that operates within a control voltage range of 3-15VDC and can handle up to 25A with proper forced convection cooling. Normally it can handle 10A at 240VAC (or 20V at 120VAC) continuously, which is enough for any appliance in the US since the breakers trip at 15A. If you’re simply happy with this you may skip this section, but feel free to read it to enlarge your noggin!
 
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Relay%20Closeup.jpg]]
+
 If you have a Reflowduino Basic and want to interface it with a relay, a good option is [this IoT enclosed relay module](https://www.amazon.com/Iot-Relay-Enclosed-High-power-Raspberry/dp/B00WV7GMA2/ref=sr_1_2?s=electronics&ie=UTF8&qid=1508611825&sr=1-2&keywords=iot+relay) which allows you to simply connect the "RLY+" and "RLY-" pins on the Reflowduino to the control pins on the relay module via the provided screw terminals. However, please note that this module isn't a solid-state relay so it may make clicking sounds every time it switches and is not suitable for fast switching, but you won't need fast switching for a reflow oven due to "thermal inertia" of the resistive heating elements.
 
 #### Control Voltage
