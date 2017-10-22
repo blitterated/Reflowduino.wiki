@@ -14,3 +14,10 @@ Ready to have some fun? Assuming you've gone through the set up and got the blin
 - Let the Reflowduino do its magic and verify that the temperature does indeed follow the desired profile
 - You can prematurely abort the process at any time with the "STOP" button on the app, but the process will automatically end on its own when finished
 - After the board cools to a reasonable temperature, take it out and see the results!
+
+## Functionality Test Code
+For reference code to test the features individually, please see the following sketches:
+- [Thermocouple Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Thermocouple_Test)
+- [Bluetooth Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Bluetooth_Test)
+- [Relay Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Relay_Test)
+- [Buzzer Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Buzzer_Test)
