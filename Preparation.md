@@ -48,11 +48,15 @@ Zero-crossing is a feature that some relays have to minimize load spikes and ens
 ### Toaster Oven
 #### Hardware
 When shopping for a toaster oven you will need to look for a few things:
--	**Heating elements:** The more heating elements the better, as this will give a more uniform heat distribution. If you look at Amazon reviews and people say it can’t even toast a slice of bread in 10 minutes, please don’t buy it. Try to avoid 
+- **Heating elements:** The more heating elements the better, as this will give a more uniform heat distribution. If you look at Amazon reviews and people say it can’t even toast a slice of bread in 10 minutes, please don’t buy it. Try to avoid 
 - **Metal tray:** You will need a flat metal tray on which to put the PCB if the toaster oven doesn’t already come with one. This is because placing the PCB directly on the grill piece will not heat up the PCB uniformly (the spots directly on top of the grill lines will be hotter than the rest).
 - **Simple:** Unless you’re wanting to make your project look like a futuristic space craft you really don’t need tons of knobs, switches, and controls. This will likely just make your life harder because these functions might need to be disabled or bypassed in order to control it with the Reflowduino. Simple and small also usually means less expensive!
 - **Small:** The smaller the oven, the more efficient and the more responsive to the control. Choose the right size for the kinds of PCB’s you will be making!
 - **Power rating:** Generally 1000W – 1500W should be good enough but it could depend on the configuration.
+
+Personally I used [this Hamilton Beach toaster oven](https://www.walmart.com/ip/Hamilton-Beach-Toaster-Oven-Model-31148/54056103) from Walmart which I bought for about $21 at the time.
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Box%20Front.jpg]]
 
 #### Insulation
 Depending on how well your toaster oven performs you may want to consider retrofitting your oven with some thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). This will allow your toaster oven to heat up better and cool down more slowly, thus saving some energy. However, if your toaster oven works just fine without the insulation, I’d say just leave it!
