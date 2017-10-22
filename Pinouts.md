@@ -58,7 +58,7 @@ There are several user-configurable solder jumpers and traces on the Reflowduino
 
 - **User LED** - This red LED (labeled "IO") is connected to digital pin 13 and also pulses after the reset button is pressed to indicate that the bootloader is active
 
-[[]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/PWR%20IO%20LEDs%20No%20Batt.jpg]]
 
 - **Charging Done** - This green LED (labeled "DONE") turns on when a LiPo battery is plugged in and fully charged
 
