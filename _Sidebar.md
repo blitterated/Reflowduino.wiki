@@ -18,11 +18,3 @@
 [[Android App Demo]]
 
 [[Reflowduino Demo]]
-
-[[Thermocouple Test]]
-
-[[Bluetooth Test]]
-
-[[Relay Test]]
-
-[[Buzzer Test]]
