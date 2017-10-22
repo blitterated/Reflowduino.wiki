@@ -76,3 +76,7 @@ There are several user-configurable solder jumpers and traces on the Reflowduino
 - **Relay Control Pads** - On the right side of the board are two pads labeled "RLY+" and "RLY-". These are the control pins of the solid state relay on the Reflowduino Pro. If you have a Reflowduino Basic, these pins can be connected to the control pins of a relay with the proper polarity.
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Relay%20Pads%20Closeup.jpg]]
+
+- **Relay Output Pads** - On the Reflowduino Pro there are two pads for soldering wires to the output of the solid-state relay. Please note that the relay in the picture below is the version with zero-crossing (PF240D25), but the version with random turn-on (PF240D25R) will normally be shipped with the Reflowduino Pro.
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Rear%20View%201.jpg]]
