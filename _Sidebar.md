@@ -8,8 +8,6 @@
 # Reflow Oven Tutorial
 [[Preparation]]
 
-[[Reflow Theory]]
-
 [[Wiring]]
 
 [[Testing]]
