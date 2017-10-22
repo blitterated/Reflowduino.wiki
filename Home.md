@@ -4,6 +4,8 @@ Better yet, all of this is completely open-source for all to enjoy, including EA
 
 Order your own Reflowduino [here](https://www.botletics.com/products/reflowduino)!
 
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Right%20Side%20View%201.jpg]]
+
 ## Tech Specs
 The Reflowduino comes in two varieties, the Reflowduino Basic which doesn’t include a solid-state relay (think Arduino Uno form factor), and Reflowduino Pro, which has a solid-state relay already mounted on-board. Below are some quick technical specifications for the Reflowduino:
 - **ATmega32u4:** This nifty little microcontroller is the same powerful brains of the well-known Arduino Leonardo with USB-to-serial conversion all handled inside the chip!
