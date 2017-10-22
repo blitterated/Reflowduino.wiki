@@ -36,9 +36,20 @@ The Reflowduino's ATmega32u4 runs on 3.3V logic, so make sure not to exceed 3.3V
 ## Config Jumpers
 There are several user-configurable solder jumpers and traces on the Reflowduino which are listed below:
 - **Charge Current** - Bridge this solder jumper with solder to set the LiPo charging current to 500mA instead of 250mA (default)
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Current%20Setter%20Closeup.jpg]]
+
 - **Buzzer** - Cut in between the two pads to disconnect digital pin 5 from the piezo buzzer. If you later change your mind it's not the end of the world! Just bridge the jumper with solder if you decide to reconnect the buzzer
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Buzzer%20Jumper%20Closeup.jpg]]
+
 - **3V3** - Bridge this jumper with solder to connect the pin directly under the jumper to 3.3V. On the Arduino this is the "VIN" pin but since the Reflowduino doesn't accept input voltages other than the LiPo battery and micro USB this pin is left floating by default
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/3V3%20Jumper%20Closeup.jpg]]
+
 - **Relay Voltage Select** - Cut the connection in between the middle and right pads with a razor blade and and bridge the left and middle pads with solder to select the USB voltage (around 5V) instead of the default 3.3V to control the relay. This is especially useful for Reflowduino Basic boards where the relay isn't already provided and a different relay requires a higher control voltage
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Voltage%20Selector%20Jumper%20Closeup.jpg]]
 
 ## LED's
 - **Power ON** - This green LED (labeled "ON" on the board) is on whenever the board is powered, whether via micro USB or LiPo battery (or both). If you really want to save energy on battery power you can de-solder the LED but be careful!
