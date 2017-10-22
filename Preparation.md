@@ -46,7 +46,7 @@ Another thing you should consider is the output current and voltage ratings of r
 Zero-crossing is a feature that some relays have to minimize load spikes and ensure smooth control of a device by waiting until the AC waveform crosses zero, at which point the relay turns it on. Usually these relays can cost a pretty penny (like $8-$10) more than others without zero-crossing. Since the Reflowduino control scheme uses a discrete on/off control of the relay and not a continuous PWM control, zero-crossing isn’t critical and the relay on the Reflowduino Pro doesn’t have this feature. However, if you select your own 
 
 ### Toaster Oven
-#### Hardware
+#### Oven Hardware
 When shopping for a toaster oven you will need to look for a few things:
 - **Heating elements:** The more heating elements the better, as this will give a more uniform heat distribution. If you look at Amazon reviews and people say it can’t even toast a slice of bread in 10 minutes, please don’t buy it. Try to avoid 
 - **Metal tray:** You will need a flat metal tray on which to put the PCB if the toaster oven doesn’t already come with one. This is because placing the PCB directly on the grill piece will not heat up the PCB uniformly (the spots directly on top of the grill lines will be hotter than the rest).
@@ -59,5 +59,12 @@ Personally I used [this 1100W Hamilton Beach toaster oven](https://www.walmart.c
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Box%20Front.jpg]]
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Box%20Back.jpg]]
 
-#### Insulation
+#### Oven Insulation
 Depending on how well your toaster oven performs you may want to consider retrofitting your oven with some thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). This will allow your toaster oven to heat up better and cool down more slowly, thus saving some energy. However, if your toaster oven works just fine without the insulation, I’d say just leave it!
+
+#### Reflow Theory
+In order to properly reflow your PCB, the temperature must follow a certain profile which depends on if you are using leaded or lead-free solder paste. Since this is becoming the norm nowadays with all the red tape and RoHS, I’ll be using lead-free solder and it has worked great from my experience. The Reflowduino controls the temperature (measured by the thermocouple) to match this thermal profile by switching the toaster oven on or off with varying durations calculated by a PID algorithm.
+
+Lead-free solder paste thermal profile (according to [Central Semiconductor Corp](https://www.centralsemi.com/content/product/leadfree/solderprofile.php))
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Lead-Free%20Thermal%20Profile.JPG]]
