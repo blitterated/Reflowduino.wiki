@@ -20,6 +20,7 @@ Please note that this app is only for Android! Sorry iOS users, an iOS version m
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/App%20Screenshot%203.png]]
 
 - Press "Disconnect" to disconnect from Bluetooth
+- Note that the app will still be running and connected to Bluetooth if you turn your phone off (but without closing the app)
 
 ## Importing Data to Excel
 Graphing the data and seeing how the reflow curve looks like is something I'm sure many of you would be curious about! Fortunately it's quite easy to do.
