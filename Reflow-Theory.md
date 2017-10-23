@@ -4,7 +4,7 @@ In order to properly reflow your PCB, the temperature must follow a certain prof
 - **No clean vs water wash** - Please see [this article](http://www.indium.com/blog/water-soluble-water-washable-water-cleanable-solder-paste-part-3-compared-to-no-clean-solder-paste.php) for more info about the differences
 - **Normal vs low temperature** - Low temperature solder pastes typically have a melting point of 138°C or lower and are advantageous if there are thermally-sensitive components on the PCB
 
-Normally you should always store your solder paste in refrigerator unless you buy "no fridge" solder paste. This extends the lifetime of the paste and also allows the components to "stick" to the PCB better when you place the components.
+Solder paste typically come in jars (larger quantities) or syringes and you should always store your solder paste in a refrigerator unless you buy "no fridge" solder paste. This extends the lifetime of the paste and also allows the components to "stick" to the PCB better when you place the components.
 
 In the Reflowduino Demo code there is a set of temperatures for generic lead-free solder paste and another set of values for low-temperature lead-free solder which has a much lower melting point. Since this is becoming the norm nowadays with all the red tape and RoHS, I’ll be using lead-free solder and it has worked great from my experience.
 
