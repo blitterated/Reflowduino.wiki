@@ -63,9 +63,9 @@ Personally I used [this 1100W Hamilton Beach toaster oven](https://www.walmart.c
 Depending on how well your toaster oven performs you may want to consider retrofitting your oven with some thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). This will allow your toaster oven to heat up better and cool down more slowly, thus saving some energy. However, if your toaster oven works just fine without the insulation, I’d say just leave it!
 
 #### Reflow Theory
-In order to properly reflow your PCB, the temperature must follow a certain profile which depends on if you are using leaded or lead-free solder paste. Since this is becoming the norm nowadays with all the red tape and RoHS, I’ll be using lead-free solder and it has worked great from my experience. The Reflowduino controls the temperature (measured by the thermocouple) to match this thermal profile by switching the toaster oven on or off with varying durations calculated by a PID algorithm.
+In order to properly reflow your PCB, the temperature must follow a certain profile which depends on if you are using leaded or lead-free solder paste. The profile will also depend on the exact composition of your solder paste, so please refer to the manufacturer's spec sheet to determine the thermal profile set points yourself. Since this is becoming the norm nowadays with all the red tape and RoHS, I’ll be using lead-free solder and it has worked great from my experience. The Reflowduino controls the temperature (measured by the thermocouple) to match this thermal profile by switching the toaster oven on or off with varying durations calculated by a PID algorithm.
 
-Lead-free solder paste thermal profile (according to [Central Semiconductor Corp](https://www.centralsemi.com/content/product/leadfree/solderprofile.php))
+Generic lead-free solder paste thermal profile (according to [Central Semiconductor Corp](https://www.centralsemi.com/content/product/leadfree/solderprofile.php))
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Lead-Free%20Thermal%20Profile.JPG]]
 
