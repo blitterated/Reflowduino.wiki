@@ -5,7 +5,7 @@
 
 [[Assembly]]
 
-# Reflow Tutorial
+# Reflow Oven Tutorial
 [[Reflow Theory]]
 
 [[Preparation]]
