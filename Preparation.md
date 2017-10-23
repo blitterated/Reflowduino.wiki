@@ -1,9 +1,9 @@
 ## Parts List
 You will need the following parts to turn a toaster oven into a PCB reflow oven:
-- Reflowduino Pro OR Reflowduino Basic + relay
+- Reflowduino Pro **OR** Reflowduino Basic + relay
 - Optional LiPo battery
 - K-type thermocouple (included with the Reflowduino)
-- Toaster Oven
+- Toaster Oven **OR** hot plate
 - Smartphone or Bluetooth-enabled device. For now, the app is only for Android. Maybe you all can help me develop apps for other platforms!
 - Some scrap wire (wire size can vary depending on what you're using it for)
 
@@ -61,3 +61,6 @@ Personally I used [this 1100W Hamilton Beach toaster oven](https://www.walmart.c
 
 #### Oven Insulation
 Depending on how well your toaster oven performs you may want to consider retrofitting your oven with some thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). This will allow your toaster oven to heat up better and cool down more slowly, thus saving some energy. However, if your toaster oven works just fine without the insulation, I’d say just leave it!
+
+### Hot Plate
+Instead of using a toaster oven you might choose a hot plate! These are even less expensive than toaster ovens and are very compact so they might be just what you want, and the control principle is exactly the same. I personally tested the Reflowduino with [this Aroma hotplate](https://www.amazon.com/gp/product/B0007QCRNU/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) which I bought for only a little over $15 on Amazon. This particular hot plate is 120V/1000W so it draws about 8.3A of current. When selecting a hot plate it is a good idea to select one that has a flat, uniform surface as much as possible. Most hot plates have a small circular part in the middle of the plate that is slightly recessed. Try to get one that minimizes this recessed region so that you can have a larger usable area to place your PCB's on. Also, the simpler the better! Try to get one that only has a single knob. Other than that, most hot plates should work!
