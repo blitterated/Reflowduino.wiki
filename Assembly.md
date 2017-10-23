@@ -25,7 +25,7 @@ Some people like to use tape or sticky tack to temporarily hold the headers in p
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Header%20Instructions%201.jpg]]
 
 - Put just enough solder on one pin of the header so that it doesn't move or fall out on its own
-- Hold the board in your hand and gently press the header toward the board
+- Hold the board in your hand and gently squeeze the body of the header against the board
 - While gently pressing on the header, use your other hand to melt the solder on the pin. The header should now move to where it's supposed to be!
 - After ensuring the alignment is correct, fully solder a second pin (doesn't really matter which one)
 - Revisit the first pin and add more solder to it if needed
