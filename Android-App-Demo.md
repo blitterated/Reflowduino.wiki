@@ -25,14 +25,29 @@ Please note that this app is only for Android! Sorry iOS users, an iOS version m
 Graphing the data and seeing how the reflow curve looks like is something I'm sure many of you would be curious about! Fortunately it's quite easy to do.
 
 - First of all, locate the file "ReflowduinoData.txt" on your phone. It should be either in internal storage or your SD card
-- Once you locate it, click and hold it and press "Share" and choose Gmail or whatever email service you use. This should automatically compose an email; email the file to yourself! An alternative to this would be to tether your phone to a computer and transfer the file that way
+- Once you locate it, click and hold it and press "Share" and choose Gmail or whatever email service you use. This should automatically compose an email; email the file to yourself! An alternative to this would be to tether your phone to a computer and transfer the file that way, or you can open it with Google Docs on your phone and it should save it online so you can view it at [https://docs.google.com/](https://docs.google.com/)
 - Now that you have the file on your computer, open ReflowduinoData.txt. You should see rows of data like "0","25.00"
 - Open Excel and start a new workbook. Copy all the data from ReflowduinoData.txt and paste it into the first cell in Excel
+
 - With all the data in Excel still selected after pasting, navigate to the "Data" tab and click "Text to Columns"
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Excel%20Screenshot%201.png]]
+
 - Select the default "Delimited" option and click "Next"
-- Select "Comma" as a delimiter and click "Next"
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Excel%20Screenshot%202.png]]
+
+- Select "Comma" as a delimiter and click "Next". Check the preview at the bottom to make sure it's what you want
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Excel%20Screenshot%203.png]]
+
 - Click "Finish" and you should see all your data as clean data in separate columns! The first column is time and the second column is temperature in degrees Celsius
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Excel%20Screenshot%204.png]]
+
 - To graph the data, select all the data in Excel and under the "Insert" tab select the graph of your choice. Scatter plots are generally a good choice and you can choose to add connecting lines between points for better visualization!
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Excel%20Screenshot%205.png]]
 
 ## Modifying the App
 The Reflowduino app was created using [Thunkable](https://thunkable.com/#/), an excellent, free graphical app-building environment. To modify the app you will need to set up an account with them then follow the instructions below to view or modify the Reflowduino app.
