@@ -10,3 +10,17 @@ Since I didn't want to re-invent the wheel, the Reflowduino uses a modified vers
 - Under Tools -> Port select the port that appears. Note that this may just be a debug port for the ATmega32u4 but that doesn't matter because the Arduino IDE will find the right port
 - Click the Upload button. You should see something like "{COM20, } / {} => {}" scrolling at the bottom of the screen. When this happens, press the RESET button on the Reflowduino. Right after doing this it should find the port and you should see something like "PORTS {} / {COM21, } => {COM21, }" and "Found upload port: COM21", after which it proceeds to upload
 - Check if the red LED blinks! If so, you're good to go for loading the Reflowduino Demo sketch or other functional test sketches!
+
+## Installing Libraries
+For the Reflowduino Demo code you will need a couple libraries:
+- [MAX31855 Library](https://github.com/adafruit/Adafruit-MAX31855-library)
+- [Arduino PID Library](https://github.com/br3ttb/Arduino-PID-Library)
+
+Click on the links above to open the Github pages of each library and click "Cone or download" and "Download ZIP"
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Github%20Screenshot%201.png]]
+
+Extract the files to your Arduino libraries folder which by default is "C:\Users\{USER_NAME}\Documents\Arduino\libraries" for Windows. Do this for both libraries and restart Arduino IDE if you had it open. An alternative way to install would be to place the ZIP files to a convenient location (like Desktop) without extracting them, and in Arduino IDE go to Sketch -> Include Library -> Add .ZIP Library... and select the ZIP files one at a time.
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Arduino%20IDE%20Screenshot%201.png]]
+
