@@ -21,6 +21,19 @@ Please note that this app is only for Android! Sorry iOS users, an iOS version m
 
 - Press "Disconnect" to disconnect from Bluetooth
 
+## Importing Data to Excel
+Graphing the data and seeing how the reflow curve looks like is something I'm sure many of you would be curious about! Fortunately it's quite easy to do.
+
+- First of all, locate the file "ReflowduinoData.txt" on your phone. It should be either in internal storage or your SD card
+- Once you locate it, click and hold it and press "Share" and choose Gmail or whatever email service you use. This should automatically compose an email; email the file to yourself! An alternative to this would be to tether your phone to a computer and transfer the file that way
+- Now that you have the file on your computer, open ReflowduinoData.txt. You should see rows of data like "0","25.00"
+- Open Excel and start a new workbook. Copy all the data from ReflowduinoData.txt and paste it into the first cell in Excel
+- With all the data in Excel still selected after pasting, navigate to the "Data" tab and click "Text to Columns"
+- Select the default "Delimited" option and click "Next"
+- Select "Comma" as a delimiter and click "Next"
+- Click "Finish" and you should see all your data as clean data in separate columns! The first column is time and the second column is temperature in degrees Celsius
+- To graph the data, select all the data in Excel and under the "Insert" tab select the graph of your choice. Scatter plots are generally a good choice and you can choose to add connecting lines between points for better visualization!
+
 ## Modifying the App
 The Reflowduino app was created using [Thunkable](https://thunkable.com/#/), an excellent, free graphical app-building environment. To modify the app you will need to set up an account with them then follow the instructions below to view or modify the Reflowduino app.
 
