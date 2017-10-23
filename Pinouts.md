@@ -62,7 +62,7 @@ There are several user-configurable solder jumpers and traces on the Reflowduino
 
 - **Charging Done** - This green LED (labeled "DONE") turns on when a LiPo battery is plugged in and fully charged
 
-[[]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/DONE%20LED.jpg]]
 
 - **Bluetooth Connection** - This blue LED (labeled "BT") flashes on/off when the Bluetooth module is not connected. The LED turns solid when a connection is made
 
