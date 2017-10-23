@@ -20,7 +20,7 @@ Stackable female headers are the same as the standard female headers above excep
 If you're a complete newbie to soldering I would suggest going through [Adafruit's Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering?view=all).
 
 Some people like to use tape or sticky tack to temporarily hold the headers in place, but personally I like to use this method, and it works for male and female headers of all sorts:
-- Insert the header into a set of holes on the board and rest the header in the holes. By no means does it have to be exactly where it should be in the end
+- Insert the header into a set of holes on the board and rest the header in the holes. By no means does it have to be exactly where it should be in the end and it will inevitably be at an angle
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Header%20Instructions%201.jpg]]
 
