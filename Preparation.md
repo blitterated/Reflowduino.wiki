@@ -75,4 +75,6 @@ This is typically summarized into four phases:
 - **Reflow** (a short period in which the temperature reaches the reflow temperature and the magic happens!)
 - **Cooldown** (the period after reflow where it cools back down to a comfortable temperature)
 
+If you want to take a look at different types of solder paste, [INDIUM Corporation](http://www.indium.com/solder-paste-and-powders/lead-free/) has a wide variety of pastes along with specs sheets that include a reflow curve for each type of paste.
+
 The Reflowduino Demo code controls the temperature by setting the maximum rates of increase/decrease in temperature for several phases of the reflow process as well as the target temperature values for each phase.
