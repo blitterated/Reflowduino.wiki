@@ -63,18 +63,30 @@ Personally I used [this 1100W Hamilton Beach toaster oven](https://www.walmart.c
 Depending on how well your toaster oven performs you may want to consider retrofitting your oven with some thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). This will allow your toaster oven to heat up better and cool down more slowly, thus saving some energy. However, if your toaster oven works just fine without the insulation, I’d say just leave it!
 
 #### Reflow Theory
-In order to properly reflow your PCB, the temperature must follow a certain profile which depends on if you are using leaded or lead-free solder paste. The profile will also depend on the exact composition of your solder paste, so please refer to the manufacturer's spec sheet to determine the thermal profile set points yourself. Since this is becoming the norm nowadays with all the red tape and RoHS, I’ll be using lead-free solder and it has worked great from my experience. The Reflowduino controls the temperature (measured by the thermocouple) to match this thermal profile by switching the toaster oven on or off with varying durations calculated by a PID algorithm.
+In order to properly reflow your PCB, the temperature must follow a certain profile which depends on if you are using leaded or lead-free solder paste. The profile will also depend on the exact composition of your solder paste, so please refer to the manufacturer's spec sheet to determine the thermal profile set points yourself. Typically there are a few categories of solder paste:
 
-Generic lead-free solder paste thermal profile (according to [Central Semiconductor Corp](https://www.centralsemi.com/content/product/leadfree/solderprofile.php))
+- **Leaded vs lead-free** - Lead-free is becoming very popular with RoHS certification and this is what I use personally, and I'll be focusing on it in this tutorial
+- **No clean vs water wash** - Please see [this article](http://www.indium.com/blog/water-soluble-water-washable-water-cleanable-solder-paste-part-3-compared-to-no-clean-solder-paste.php) for more info about the differences
+- **Normal vs low temperature** - Low temperature solder pastes typically have a melting point of 138°C or lower and are advantageous if there are thermally-sensitive components on the PCB
 
-[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Lead-Free%20Thermal%20Profile.JPG]]
+Normally you should always store your solder paste in refrigerator unless you buy "no fridge" solder paste. This extends the lifetime of the paste and also allows the components to "stick" to the PCB better when you place the components.
 
-This is typically summarized into four phases:
-- **Preheat** (from room temperature to a soaking point, generally around 150°C)
+In the Reflowduino Demo code there is a set of temperatures for generic lead-free solder paste and another set of values for low-temperature lead-free solder which has a much lower melting point. Since this is becoming the norm nowadays with all the red tape and RoHS, I’ll be using lead-free solder and it has worked great from my experience.
+
+Generic lead-free solder paste reflow curve (provided by Chip Quik®):
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Lead%20Free%20No%20Clean%20Reflow%20Curve.JPG]]
+
+Low temperature lead-free solder paste reflow curve:
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Lead%20Free%20Low%20Temp%20No%20Clean%20Reflow%20Curve.JPG]]
+
+The reflow process is typically summarized into four phases:
+- **Preheat** (from room temperature to a soaking point)
 - **Soak** ("soaking" at the preheat temperature but increasing slowly to the reflow temperature)
 - **Reflow** (a short period in which the temperature reaches the reflow temperature and the magic happens!)
 - **Cooldown** (the period after reflow where it cools back down to a comfortable temperature)
 
-If you want to take a look at different types of solder paste, [INDIUM Corporation](http://www.indium.com/solder-paste-and-powders/lead-free/) has a wide variety of pastes along with specs sheets that include a reflow curve for each type of paste.
+If you want to take a look at different types of solder paste, [Chip Quik®](http://www.chipquik.com/store/index.php?cPath=500) has a variety of solder pastes with datasheets for each one, including reflow curves for each type.
 
-The Reflowduino Demo code controls the temperature by setting the maximum rates of increase/decrease in temperature for several phases of the reflow process as well as the target temperature values for each phase.
+The Reflowduino controls the temperature (measured by the thermocouple) to match the thermal profile by switching the toaster oven on or off with varying duration calculated by a PID algorithm. The temperature is controlled such that it reaches the set point temperature values by increasing or decreasing at the predefined rates of increase/decrease in temperature for the phases of the reflow process.
