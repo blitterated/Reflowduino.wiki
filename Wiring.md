@@ -5,15 +5,15 @@ The only thing you need to do to control the oven is connect the two relay outpu
 
 Please note that this control scheme is exactly the same for hot plates. Also, for the Reflowduino Basic you will have to connect an external relay to the relay control pads on the Reflowduino.
 
+**IMPORTANT DISCLAIMER:** Again, if you don't know what you're doing, please do not attempt this! All actions are are you own risk. It is not recommended to use this setup for extended usage and this was used for demonstration purposes only! If you attempt this project please solder the wires and use proper insulation and use proper safety precautions like certified safety glasses and gloves. Never adjust wiring with the power cord plugged in!
+
 ## Wiring
 ### Hot Plate Wiring
 For hot plates with a single temperature control knob you can either choose to break open the device and bypass the temperature knob or you can simply turn it to max it out at HIGH. The reason this works is because the temperature control operates on thermal expansion of metal contacts inside. By turning the the knob to the highest setting you're simply allowing the the device to always conduct, which is just what we want since the Reflowduino will be taking care of the control anyway. If you want you can permanently glue the knob to HIGH if you think you'll forget to check it. This method leaves us with only the power cord to worry about! Below is a test setup I used for the hot plate:
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Hot%20Plate%20Demo%20Setup.jpg]]
 
-**IMPORTANT DISCLAIMER:** Again, if you don't know what you're doing, please do not attempt this! All actions are are you own risk. It is not recommended to use this setup for extended usage and this was used for demonstration purposes only! If you attempt this project please solder the wires and use proper insulation and use proper safety precautions like certified safety glasses and gloves. Never adjust wiring with the power cord plugged in!
-
-Here's a closeup of the wiring.
+Here's a closeup of part of the wiring:
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Hot%20Plate%20Demo%20Setup%20Closeup.jpg]]
 
