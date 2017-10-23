@@ -2,8 +2,8 @@
 Ready to have some fun? Assuming you've gone through the set up and got the blink sketch working, now is the time to start testing for real!
 
 - Attach the K-type thermocouple with the red and yellow wires as indicated next to the Reflowduino screw terminal
-- Load the [Reflowduino Demo](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Reflowduino_Demo) sketch in Arduino IDE
-- Upload the sketch to the Reflowduino and open the serial monitor
+- Load the [Reflowduino Demo](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Reflowduino_Demo) sketch in Arduino IDE. Make sure that you also have the file "pitches.h" in the same folder as the Reflowduino_Demo.ino sketch otherwise it won't compile
+- Upload the sketch to the Reflowduino and open the serial monitor.
 - You should see the temperature values appearing periodically in the serial monitor. This should be approximately the ambient temperature where you're at (typically around 21-25 degrees Celsius)
 - Note that the line "while (!Serial) delay(1);" in the setup() function should be commented out after you are done debugging, because this line waits for the serial monitor to open before the Reflowduino will run the code!
 - If you haven't already, follow [these instructions]() to install the demo Android app
