@@ -17,10 +17,10 @@ Low temperature lead-free solder paste reflow curve:
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Lead%20Free%20Low%20Temp%20No%20Clean%20Reflow%20Curve.JPG]]
 
 The reflow process is typically summarized into four phases:
-- **Preheat** (from room temperature to a soaking point)
-- **Soak** ("soaking" at the preheat temperature but increasing slowly to the reflow temperature)
-- **Reflow** (a short period in which the temperature reaches the reflow temperature and the magic happens!)
-- **Cooldown** (the period after reflow where it cools back down to a comfortable temperature)
+- **Preheat** - from room temperature to a soaking point, the first horizontal axis label)
+- **Soak** - "soaking" at the preheat temperature but increasing slowly to the reflow temperature, the third label
+- **Reflow** - a short period in which the temperature reaches the reflow temperature (fourth label) and here the magic happens!
+- **Cooldown** - the period after reflow where it cools back down to a comfortable temperature
 
 If you want to take a look at different types of solder paste, [Chip Quik®](http://www.chipquik.com/store/index.php?cPath=500) has a variety of solder pastes with datasheets for each one, including reflow curves for each type.
 
