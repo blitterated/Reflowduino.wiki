@@ -6,3 +6,8 @@ The only thing you need to do to control the oven is connect the two relay outpu
 Please note that this control scheme is exactly the same for hot plates. Also, for the Reflowduino Basic you will have to connect an external relay to the relay control pads on the Reflowduino.
 
 ## Wiring
+### Toaster Oven Wiring
+
+
+### Hot Plate Wiring
+The hot plate 
