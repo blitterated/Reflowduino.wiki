@@ -4,6 +4,7 @@ You will need the following parts to turn a toaster oven into a PCB reflow oven:
 - Optional LiPo battery
 - K-type thermocouple (included with the Reflowduino)
 - Toaster Oven **OR** hot plate
+- A drill and small drill bit (to make a hole for the thermocouple)
 - Smartphone or Bluetooth-enabled device. For now, the app is only for Android. Maybe you all can help me develop apps for other platforms!
 - Some scrap wire (wire size can vary depending on what you're using it for)
 
