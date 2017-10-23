@@ -5,7 +5,7 @@ The only thing you need to do to control the oven is connect the two relay outpu
 
 Please note that this control scheme is exactly the same for hot plates. Also, for the Reflowduino Basic you will have to connect an external relay to the relay control pads on the Reflowduino.
 
-**IMPORTANT DISCLAIMER:** Again, if you don't know what you're doing, please do not attempt this! All actions are are you own risk. It is not recommended to use this setup for extended usage and this was used for demonstration purposes only! If you attempt this project please solder the wires and use proper insulation and use proper safety precautions like certified safety glasses and gloves. Never adjust wiring with the power cord plugged in!
+**IMPORTANT DISCLAIMER:** Again, if you don't know what you're doing, please do not attempt this! All actions are are you own risk. It is not recommended to use this setup for extended usage and this was used for demonstration purposes only! If you attempt this project please solder the wires and use proper insulation and take proper safety precautions like certified safety glasses and gloves. Never adjust wiring with the power cord plugged in!
 
 ## Wiring
 ### Hot Plate Wiring
@@ -17,7 +17,7 @@ Here's a closeup of part of the wiring:
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Hot%20Plate%20Demo%20Setup%20Closeup.jpg]]
 
-If you are using something like [this enclosed relay](https://www.adafruit.com/product/2935) with the Reflowduino Basic, you simply only have to plug in the hot plate's power cord into one of the provided receptacles; solder wires from the Reflowduino's "RLY+" and "RLY-" pads and secure them in the relay module's screw terminals; and finally, plug in the relay module itself and turn the switch on!
+If you are using something like [this enclosed relay](https://www.adafruit.com/product/2935) with the Reflowduino Basic, you simply only have to plug in the hot plate's power cord into one of the provided receptacles; solder wires from the Reflowduino's "RLY+" and "RLY-" pads and secure them in the relay module's screw terminals; and finally, plug in the relay module itself and turn the switch on! I'm currently working on a junction box for the Reflowduino Pro that will simplify the wiring and consolidate everything as a single box!
 
 In order to keep the thermocouple pressed against the hot plate, I used a large wrench socket which I placed on top of the metal thermocouple tip. This turned out to work quite well. However, a more permanent solution would be to drill a hole and fasten the thermocouple with a metal shim attached to the hot plate using a screw.
 
