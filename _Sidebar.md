@@ -6,9 +6,9 @@
 [[Assembly]]
 
 # Reflow Oven Tutorial
-[[Preparation]]
-
 [[Reflow Theory]]
+
+[[Preparation]]
 
 [[Wiring]]
 
