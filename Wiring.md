@@ -6,8 +6,12 @@ The only thing you need to do to control the oven is connect the two relay outpu
 Please note that this control scheme is exactly the same for hot plates. Also, for the Reflowduino Basic you will have to connect an external relay to the relay control pads on the Reflowduino.
 
 ## Wiring
-### Toaster Oven Wiring
-
-
 ### Hot Plate Wiring
-The hot plate 
+For hot plates with a single temperature control knob you can either choose to break open the device and bypass the temperature knob or you can simply turn it to max it out at HIGH. The reason this works is because the temperature control operates on thermal expansion of metal contacts inside. By turning the the knob to the highest setting you're simply allowing the the device to always conduct, which is just what we want since the Reflowduino will be taking care of the control anyway. If you want you can permanently glue the knob to HIGH if you think you'll forget to check it. This method leaves us with only the power cord to worry about!
+
+[[https://drive.google.com/file/d/0BwMsfzc9fsFrLU95RVptVEJBTGs/view?usp=sharing]]
+
+### Toaster Oven Wiring
+Toaster ovens are a little harder to work with (but not much harder) than hot plates with since they have multiple knobs and these knobs don't only control temperature. Also, depending on how fancy you want to get, you might want to drill a hole for the thermocouple to be routed inside the oven. This means we have to take a look at the guts of it! For this tutorial I'll be using a [cheap Hamilton Beach toaster oven](https://www.walmart.com/ip/Hamilton-Beach-Toaster-Oven-Model-31148/54056103).
+
+[[]]
