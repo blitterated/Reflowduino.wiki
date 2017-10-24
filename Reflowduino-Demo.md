@@ -15,6 +15,13 @@ Ready to have some fun? Assuming you've gone through the set up and got the blin
 - You can prematurely abort the process at any time with the "STOP" button on the app, but the process will automatically end on its own when finished
 - After the board cools to a reasonable temperature, take it out and see the results!
 
+### Reflowduino Excel Keyboard!
+The ATmega32u4 can be used as an HID (human interface device) such as a mouse or keyboard. One really cool way we can use this is to make the Reflowduino "type" the data points in Excel and graph the data in real time! However, this requires that the Reflowduino be connected to a computer.
+
+- Open the demo Excel file [Excel graph demo](https://github.com/botletics/Reflowdiuno/blob/master/Example%20Code/Excel%20Graph%20Demo.xlsx)
+- Place the cursor on the first cell (A1). This is where the Reflowduino will begin typing
+- Open the app, connect to Bluetooth, and when you press "START" the Reflowduino should start typing in the time and temperature values into Excel! [Here is a video]() showing this in action
+
 ## Functionality Test Code
 For reference code to test the features individually, please see the following sketches:
 - [Thermocouple Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Thermocouple_Test)
