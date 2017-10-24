@@ -60,8 +60,12 @@ Personally I used [this 1100W Hamilton Beach toaster oven](https://www.walmart.c
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Box%20Front.jpg]]
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Box%20Back.jpg]]
 
+This toaster oven actually feels quite decent and it comes with a grill, cooking tray, and drip tray. The cooking tray has a crazy bumpy pattern on it which is certainly not ideal for reflowing so I decided to simply toss aside both the metal grill and the main tray and just use the drip tray instead! It turned out to be perfect for what I need because the drip tray is nice and flat for most of it and it's thin as well. Eliminating the metal grill and cooking tray reduces the amount of metal that needs to be heated up during reflow, so bingo!
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Drip%20Tray%20Only.jpg]]
+
 #### Oven Insulation
-Depending on how well your toaster oven performs you may want to consider retrofitting your oven with some thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). This will allow your toaster oven to heat up better and cool down more slowly, thus saving some energy. However, if your toaster oven works just fine without the insulation, I’d say just leave it!
+Some people retrofit their ovens with thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). However, although this will allow your toaster oven to heat up quicker it will retain the heat and therefore cool down more slowly. This will save energy but may not be desirable because it might take ages for it to cool down! I personally wouldn't bother with the insulation but let me know if I'm wrong.
 
 ### Hot Plate
 Instead of using a toaster oven you might choose a hot plate! These are even less expensive than toaster ovens and are very compact so they might be just what you want, and the control principle is exactly the same. I personally tested the Reflowduino with [this Aroma hotplate](https://www.amazon.com/gp/product/B0007QCRNU/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) which I bought for only a little over $15 on Amazon. This particular hot plate is 120V/1000W so it draws about 8.3A of current.
