@@ -62,17 +62,19 @@ Personally I used [this 1100W Hamilton Beach toaster oven](https://www.walmart.c
 
 This toaster oven actually feels quite decent and it comes with a grill, cooking tray, and drip tray.
 
-[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Door%20Open.jpg]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Metal%20Grill.jpg]]
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Cooking%20Tray.jpg]]
 
-[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Metal%20Grill.jpg]]
-
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Drip%20Tray.jpg]]
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Door%20Open.jpg]]
 
 The cooking tray has a crazy bumpy pattern on it which is certainly not ideal for reflowing so I decided to simply toss aside both the metal grill and the main tray and just use the drip tray instead! It turned out to be perfect for what I need because the drip tray is nice and flat for most of it and it's thin as well. Eliminating the metal grill and cooking tray reduces the amount of metal that needs to be heated up during reflow, so bingo!
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Drip%20Tray%20Only.jpg]]
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Drip%20Tray%20Out%20with%20PCB.jpg]]
 
 #### Oven Insulation
 Some people retrofit their ovens with thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). However, although this will allow your toaster oven to heat up quicker it will retain the heat and therefore cool down more slowly. This will save energy but may not be desirable because it might take ages for it to cool down! I personally wouldn't bother with the insulation but let me know if I'm wrong.
