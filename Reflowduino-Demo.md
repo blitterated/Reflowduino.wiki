@@ -20,7 +20,8 @@ The ATmega32u4 can be used as an HID (human interface device) such as a mouse or
 
 - Open the demo Excel file [Excel graph demo](https://github.com/botletics/Reflowdiuno/blob/master/Example%20Code/Excel%20Graph%20Demo.xlsx)
 - Place the cursor on the first cell (A1). This is where the Reflowduino will begin typing
-- Open the app, connect to Bluetooth, and when you press "START" the Reflowduino should start typing in the time and temperature values into Excel! [Here is a video]() showing this in action
+- Open the app, connect to Bluetooth, and when you press "START" the Reflowduino should start typing in the time and temperature values into Excel! [Here is a demo video](https://drive.google.com/file/d/0BwMsfzc9fsFrZVI1eUl5azhJa2c/view?usp=sharing) showing this in action
+- Once you press "STOP" it will stop inputting data into Excel
 
 ## Functionality Test Code
 For reference code to test the features individually, please see the following sketches:
