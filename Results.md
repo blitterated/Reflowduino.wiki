@@ -1,9 +1,9 @@
 ## Hot Plate Results
-The hot plate heats up fine but stays hot even after turned off completely, making it impossible to cool down on its own at a reasonable rate. This is due to the thermal mass of the plate which makes the plate retain heat even when the power is cut. Below shows a reflow curve that was collected using the Excel HID keyboard feature in the Reflowduino Demo code. The preheat temperature was set to 50°C, soak set to 80°C, and reflow set to 100°C for testing purposes (so I didn't have to wait a really long time).
+The hot plate heats up fine but stays hot even after turned off completely, making it impossible to cool down on its own at a reasonable rate. This is due to the thermal mass of the plate which makes the plate retain heat even when the power is cut. Below shows a reflow curve that was collected using the Excel HID keyboard feature in the Reflowduino Demo code. The starting temperature was a bit high because I hadn't waited for the plate to cool down (yes, it takes a very long time!) after a previous use. The preheat temperature was set to 50°C, soak set to 80°C, and reflow set to 100°C for testing purposes. The rates of change were set to 2°C/s for preheat, 0.7°C/s for preheat, 2°C/s for reflow, and -4°C/s for cooldown.
 
-[[]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Hot%20Plate%20Reflow%20Data%201.JPG]]
 
-As seen from the data, the temperature actually overshot past the test
+As seen from the data, the temperature actually overshot past 100°C to about 113°C. The rate of temperature increase seemed to be a very linear 1°C/s increase all the way up to the reflow temperature. The rate of temperature decrease was a mere 0.08°C/s (very slow!!!). This data proves that this particular hot plate is not good for reflow because . I think I'd also venture to say that most of these types of hot plates would not be good for reflowing because of the thermal inertia that makes it overshoot the reflow temperature and cool down extremely slowly.
 
 ## Toaster Oven Results
 The toaster oven results were much better than the hot plate, mainly because of more responsive heating and cooling compared to the laggy hot plate with high thermal inertia. This contributed to extremely nice reflow curves like the one shown below!
