@@ -15,9 +15,9 @@ Please note that this app is only for Android! Sorry iOS users, an iOS version m
 - You should now see temperature values on the screen. Click the temperature unit (degrees C or F) to convert between them. Please note that you cannot change the temperature unit after starting the reflow process, since this would mess up the graph and data points
 - Press the "START" button to start the reflow process. This will also bring up a graph that plots the temperature points vs time on the screen. For now this graph has to refresh for each data point which can be annoying, but maybe you all can help fix that!
 - Press "STOP" to abort the process, and the app will automatically save the temperature data to ReflowduinoData.txt in either your phone's internal storage or SD card directory (if internal storage is full). You can find this file with your native file explorer. Use this file to graph the data in Excel (explained in the next section) and have fun with it!
-- After aborting the process (or when the Reflowduino tells the app that it's complete) the graph should freeze so you can view the data. Press the "CLEAR" button when you're done with the graph, and it will clear the graph. Here's an example graph where I changed the temperature by squeezing the thermocouple tip against my fingers and letting it go randomly:
+- After aborting the process (or when the Reflowduino tells the app that it's complete) the graph should freeze so you can view the data. Press the "CLEAR" button when you're done with the graph, and it will clear the graph. Here's an example graph from a hot plate reflow test:
 
-[[https://github.com/botletics/Reflowdiuno/blob/master/Media/App%20Screenshot%203.png]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/App%20Screenshot%204.png]]
 
 - Press "Disconnect" to disconnect from Bluetooth
 - Note that the app will still be running and connected to Bluetooth if you turn your phone off (but without closing the app)
