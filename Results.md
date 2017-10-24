@@ -3,7 +3,11 @@ The hot plate heats up fine but stays hot even after turned off completely, maki
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Hot%20Plate%20Reflow%20Data%201.JPG]]
 
-As seen from the data, the temperature actually overshot past 100°C to about 113°C. The rate of temperature increase seemed to be a very linear 1°C/s increase all the way up to the reflow temperature. The rate of temperature decrease was a mere 0.08°C/s (very slow!!!). This data proves that this particular hot plate is not good for reflow because . I think I'd also venture to say that most of these types of hot plates would not be good for reflowing because of the thermal inertia that makes it overshoot the reflow temperature and cool down extremely slowly.
+As seen from the data, the temperature actually overshot past 100°C to about 113°C. The rate of temperature increase seemed to be a mere 0.46°C/s increase all the way up to the reflow temperature. The rate of temperature decrease was a teeny tiny 0.08°C/s (very slow!!!). Additionally, the following graph of the hot plate turned to HIGH and directly plugged in (without being controlled by the Reflowduino) indicates that this 0.46°C/s increase is the best the hot plate can do:
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Hot%20Plate%20Data%20-%20No%20Control.JPG]]
+
+This data proves that this particular hot plate is not suitable for reflow because of its inability to heat up quickly and cool down quickly due to high thermal inertia. For cooking ramen noodles this might be OK, but for us this is a big no no.
 
 ## Toaster Oven Results
 The toaster oven results were much better than the hot plate, mainly because of more responsive heating and cooling compared to the laggy hot plate with high thermal inertia. This contributed to extremely nice reflow curves like the one shown below!
