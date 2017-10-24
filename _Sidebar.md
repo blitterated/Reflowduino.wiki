@@ -10,7 +10,7 @@
 
 [[Preparation]]
 
-[[Testing]]
+[[Wiring]]
 
 [[Results]]
 
