@@ -10,9 +10,9 @@
 
 [[Preparation]]
 
-[[Wiring]]
-
 [[Testing]]
+
+[[Results]]
 
 # Software
 [[Arduino IDE Setup]]
