@@ -70,9 +70,11 @@ This toaster oven actually feels quite decent and it comes with a grill, cooking
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Door%20Open.jpg]]
 
-The cooking tray has a crazy bumpy pattern on it which is certainly not ideal for reflowing so I decided to simply toss aside both the metal grill and the main tray and just use the drip tray instead! It turned out to be perfect for what I need because the drip tray is nice and flat for most of it and it's thin as well. Eliminating the metal grill and cooking tray reduces the amount of metal that needs to be heated up during reflow, so bingo!
+The cooking tray has a crazy bumpy pattern on it which is certainly not ideal for reflowing so I decided to simply toss aside both the metal grill and the main tray and just use the drip tray instead! It turned out to be perfect for what I need because the drip tray is nice and flat for most of it and it's thin as well. Eliminating the metal grill and cooking tray reduces the amount of metal that needs to be heated up during reflow, which means better temperature control.
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Drip%20Tray%20Only.jpg]]
+
+Bingo!!! Time to start cookin'!
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Drip%20Tray%20Out%20with%20PCB.jpg]]
 
