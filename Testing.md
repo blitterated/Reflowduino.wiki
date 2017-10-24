@@ -26,6 +26,6 @@ In order to keep the thermocouple pressed against the hot plate, I used a large 
 [This video]() shows the app collecting and graphing the data via Bluetooth.
 
 ### Toaster Oven Wiring
-Toaster ovens are a little harder to work with (but not much harder) than hot plates with since they have multiple knobs and these knobs don't only control temperature. Also, depending on how fancy you want to get, you might want to drill a hole for the thermocouple to be routed inside the oven. This means we have to take a look at the guts of it! For this tutorial I'll be using a [cheap Hamilton Beach toaster oven](https://www.walmart.com/ip/Hamilton-Beach-Toaster-Oven-Model-31148/54056103).
+Toaster ovens are a little harder to work with (but not much harder) than hot plates with since they have multiple knobs and these knobs don't only control temperature. Also, depending on how fancy you want to get, you might want to drill a hole for the thermocouple to be routed inside the oven. This means we have to take a look at the guts of it!
 
 [[]]
