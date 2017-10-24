@@ -7,7 +7,7 @@ As seen from the data, the temperature actually overshot past 100°C to about 11
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Hot%20Plate%20Data%20-%20No%20Control.JPG]]
 
-This data proves that this particular hot plate is not suitable for reflow because of its inability to heat up quickly and cool down quickly due to high thermal inertia. For cooking ramen noodles this might be OK, but for us this is a big no no.
+(As you can see, I didn't bother waiting a day for it to cool back down...) This data proves that this particular hot plate is not suitable for reflow because of its inability to heat up quickly and cool down quickly due to high thermal inertia. For cooking ramen noodles this might be OK, but for us this is a big no no.
 
 ## Toaster Oven Results
 The toaster oven results were much better than the hot plate, mainly because of more responsive heating and cooling compared to the laggy hot plate with high thermal inertia. This contributed to extremely nice reflow curves like the one shown below!
