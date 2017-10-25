@@ -26,6 +26,7 @@ The ATmega32u4 can be used as an HID (human interface device) such as a mouse or
 ## Functionality Test Code
 For reference code to test the features individually, please see the following sketches:
 - [Thermocouple Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Thermocouple_Test)
+- [PID Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/PID_Test)
 - [Bluetooth Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Bluetooth_Test)
 - [Relay Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Relay_Test)
 - [Buzzer Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Buzzer_Test)
