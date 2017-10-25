@@ -38,11 +38,15 @@ There were a total of fifteen screws that I had to take out, including the four 
 
 Now that the casing is gone, here's a look at the inside. (Be careful, the sheet metal can be sharp and there are screws poking out in some places!) The power cord comes in from the hole at bottom right of the picture and gets spliced via two screw caps into the rest of the circuit. There are two heating elements (top and bottom) and these are wired up to the knobs so that they can be controlled independently (like broil vs bake, etc).
 
-[[]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Original%20Wiring.jpg]]
+
+Both heating elements are connected on the other side and the return wire is tied directly to neutral:
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Filament%20Return%20Wire.jpg]]
 
 What we want to do is bypass all the knobs while keeping them intact since I don't have any plans for mounting anything in their place. Also, most people like to put their controllers inside the toaster oven enclosure, but I think it's easier, safer, and more convenient to simply place all the controls outside and control the oven from the power cord rather than from the inside. So instead of splicing the live wire inside the toaster I'll bypass all the knobs on the inside by disconnecting the knobs that are attached to the live wire (the red wire in the picture) and connecting the two heater tubes together to the live wire. This means that after the tweaks and without the Reflowduino the oven will turn on at max power when you plug it in! However, you're free to do whatever suits you best. Also keep in mind I'm also working on making a custom junction box that will allow everything to be connected simply by plugging things into the box so really the only work would be to bypass the knobs inside!
 
-[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Original%20Wiring.jpg]]
+[[]]
 
 Since the wires on the heater filaments are spot-welded (because they normally get hot and could potentially melt solder) they need to be disconnected from the knobs instead. However, both heater tubes need to be connected to each other and to the live wire, so this affords us the opportunity to simply connect them together after disconnecting them from the knobs. I ended up using two wires coming from the live wire at the bottom right and two blade crimp connectors on the other ends so that they snapped into the two black wires from the heater tubes to make a nice connection. I disconnected the red wire (which runs to a knob) and protected it with a bit of heat shrink tubing. Before soldering the connections it is a good idea to slip the heat shrink tubing over the wires so that you don't bump your head in the wall later!
 
