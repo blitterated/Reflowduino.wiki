@@ -32,7 +32,7 @@ Here's how my toaster oven looks like on when placed up-side-down on the table:
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Bottom%20View.jpg]]
 
-There were a total of thirteen screws that I had to take out, including the four plastic feet. The two front feet of the oven have little rubber caps that sit in them, so pry those out to reveal the screws underneath. After unscrewing all the screws I was able to slide the black casing out and away from the toaster.
+There were a total of fifteen screws that I had to take out, including the four plastic feet. The two front feet of the oven have little rubber caps that sit in them, so pry those out to reveal the screws underneath. There is also one screw sitting behind each of the front feet that aren't visible in the picture. After unscrewing all the screws I was able to slide the black casing out and away from the toaster.
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Bottom%20Ortho%20View.jpg]]
 
