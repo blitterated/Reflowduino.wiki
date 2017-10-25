@@ -20,11 +20,11 @@ The ATmega32u4 can be used as an HID (human interface device) such as a mouse or
 
 - Open the demo Excel file [Excel graph demo](https://github.com/botletics/Reflowdiuno/blob/master/Example%20Code/Excel%20Graph%20Demo.xlsx)
 - Place the cursor on the first available cell (A2). This is where the Reflowduino will begin typing when the process is initiated via Bluetooth
-- Open the app, connect to Bluetooth, and when you press "START" the Reflowduino should begin typing in the time and temperature values as well as the relay state into Excel! [Here is a demo video](https://drive.google.com/file/d/0BwMsfzc9fsFrZVI1eUl5azhJa2c/view?usp=sharing) showing this in action. NOTE: Make sure you're in Excel when you press "START" otherwise it can't enter the data and you might see random things happen because it will simulate pressing Tab and Enter!
+- Open the app, connect to Bluetooth, and when you press "START" the Reflowduino should begin typing in the time and temperature values into Excel! [Here is a demo video](https://drive.google.com/file/d/0BwMsfzc9fsFrZVI1eUl5azhJa2c/view?usp=sharing) showing this in action. NOTE: Make sure you're in Excel when you press "START" otherwise it can't enter the data and you might see random things happen because it will simulate pressing Tab and Enter!
 - Once you press "STOP" it will stop inputting data into Excel
 
 ## Functionality Test Code
-For reference code to test the features individually, please see the following sketches:
+For example code to test the features individually, please see the following sketches:
 - [Thermocouple Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Thermocouple_Test)
 - [PID Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/PID_Test)
 - [Bluetooth Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Bluetooth_Test)
