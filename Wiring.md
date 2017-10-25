@@ -46,11 +46,15 @@ Both heating elements are connected on the other side and the return wire is tie
 
 What we want to do is bypass all the knobs while keeping them intact since I don't have any plans for mounting anything in their place. Also, most people like to put their controllers inside the toaster oven enclosure, but I think it's easier, safer, and more convenient to simply place all the controls outside and control the oven from the power cord rather than from the inside. So instead of splicing the live wire inside the toaster I'll bypass all the knobs on the inside by disconnecting the knobs that are attached to the live wire (the red wire in the picture) and connecting the two heater tubes together to the live wire. This means that after the tweaks and without the Reflowduino the oven will turn on at max power when you plug it in! However, you're free to do whatever suits you best. Also keep in mind I'm also working on making a custom junction box that will allow everything to be connected simply by plugging things into the box so really the only work would be to bypass the knobs inside!
 
-[[]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Annotated%20Wiring.jpg]]
 
 Since the wires on the heater filaments are spot-welded (because they normally get hot and could potentially melt solder) they need to be disconnected from the knobs instead. However, both heater tubes need to be connected to each other and to the live wire, so this affords us the opportunity to simply connect them together after disconnecting them from the knobs. I ended up using two wires coming from the live wire at the bottom right and two blade crimp connectors on the other ends so that they snapped into the two black wires from the heater tubes to make a nice connection. I disconnected the red wire (which runs to a knob) and protected it with a bit of heat shrink tubing. Before soldering the connections it is a good idea to slip the heat shrink tubing over the wires so that you don't bump your head in the wall later!
 
-[[]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Crimp%20Connectors.jpg]]
+
+Here's the finished wiring:
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Finished%20Wiring.jpg]]
 
 After all the wiring was complete, test the oven by plugging it directly in to a power outlet. Both heating filaments should turn on. If they do, unplug it and you're ready to switch the live wire with the Reflowduino! Using the same connections as shown in the previous page of this tutorial connect the toaster's neutral wire directly to the the wall's power cord while putting the Reflowduino (or relay) in series with the live wire. Again, I'm in the process of making a custom junction box just for this purpose! Here's my setup using alligator clips:. Also note that I didn't bother permanently attaching the thermocouple to anything, but simply shut the door gently against the thermocouple wire with the tip resting on the drip tray that I used as the reflow pan.
 
