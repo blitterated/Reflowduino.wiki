@@ -26,6 +26,21 @@ In order to keep the thermocouple pressed against the hot plate, I used a large 
 [This video](https://drive.google.com/file/d/0BwMsfzc9fsFrZnFWLVlTOTRBLWs/view?usp=sharing) shows the app collecting and graphing the data via Bluetooth.
 
 ### Toaster Oven Wiring
-Toaster ovens are a little harder to work with (but not much harder) than hot plates with since they have multiple knobs and these knobs don't only control temperature. Also, depending on how fancy you want to get, you might want to drill a hole for the thermocouple to be routed inside the oven. This means we have to take a look at the guts of it!
+Toaster ovens are a little harder to work with (but not much harder) than hot plates since they have multiple knobs and these knobs don't only control temperature. Also, depending on if your controller is going to be inside the toaster oven enclosure you might want to drill a hole for the thermocouple to be routed to the inside the oven. Let's take a look!
+
+Here's how my toaster oven looks like on when placed up-side-down on the table:
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Bottom%20View.jpg]]
+
+There were a total of thirteen screws that I had to take out, including the four plastic feet. The two front feet of the oven have little rubber caps that sit in them, so pry those out to reveal the screws underneath. After unscrewing all the screws I was able to slide the black casing out and away from the toaster.
 
 [[]]
+
+Now that the casing is gone, here's a look at the inside. (Be careful, the sheet metal can be sharp and there are screws poking out in some places!) The power cord comes in from the hole at bottom right of the picture and gets spliced via two screw caps into the rest of the circuit. There are two heating elements (top and bottom) and these are wired up to the knobs so that they can be controlled independently (like broil vs bake, etc).
+
+[[]]
+
+What we want to do is bypass all the knobs while keeping them intact since I don't have any plans for mounting anything in their place. Also, most people like to put their controllers inside the toaster oven enclosure, but I think it's easier, safer, and more convenient to simply place all the controls outside and control the oven from the power cord rather than from the inside. So instead of splicing the live wire inside the toaster I'll bypass all the knobs on the inside by disconnecting the knobs that are attached to the live wire (the red wire in the picture) and connecting the two heater tubes together to the live wire. This means that after the tweaks and without the Reflowduino the oven will turn on at max power when you plug it in! However, you're free to do whatever suits you best. Also keep in mind I'm also working on making a custom junction box that will allow everything to be connected simply by plugging things into the box so really the only work would be to bypass the knobs inside!
+
+[[]]
+
