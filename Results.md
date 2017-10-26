@@ -29,9 +29,11 @@ In order to test the effects of the gains, I wrote the [PID Test sketch](https:/
 Using lower P and high D gains surprisingly yielded more overshoot:
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/PID%20Test%202.JPG]]
 
-[[]]
+Using a lower P gain decreased overshoot but increased the settling time as expected:
 
-From these results I picked 
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/PID%20Test%203.JPG]]
+
+From these results one may conclude that it might just be easier and more effective to simply compensate for the overshoot by subtracting a constant.
 
 
 ## Conclusions
