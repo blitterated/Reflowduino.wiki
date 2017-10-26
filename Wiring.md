@@ -66,4 +66,4 @@ After all the wiring was complete, test the oven by plugging it directly in to a
 
 You're ready to go! Connect your phone to the Reflowduino and start cooking! Check out these videos showing this setup in action:
 - [Video of the setup and operation](https://drive.google.com/file/d/0BwMsfzc9fsFrYXJmQU5iQnloOHM/view?usp=sharing)
-- [Video at the end of the reflow process]()
+- [Video at the end of the reflow process](https://drive.google.com/file/d/0BwMsfzc9fsFrb0xDSVFvcFBlbVU/view?usp=sharing)
