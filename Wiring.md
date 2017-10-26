@@ -48,7 +48,11 @@ What we want to do is bypass all the knobs while keeping them intact since I don
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Annotated%20Wiring.jpg]]
 
-Since the wires on the heater filaments are spot-welded (because they normally get hot and could potentially melt solder) they need to be disconnected from the knobs instead. However, both heater tubes need to be connected to each other and to the live wire, so this affords us the opportunity to simply connect them together after disconnecting them from the knobs. I ended up using two wires coming from the live wire at the bottom right and two blade crimp connectors on the other ends so that they snapped into the two black wires from the heater tubes to make a nice connection. I disconnected the red wire (which runs to a knob) and protected it with a bit of heat shrink tubing. Before soldering the connections it is a good idea to slip the heat shrink tubing over the wires so that you don't bump your head in the wall later!
+Since the wires on the heater filaments are spot-welded (because they normally get hot and could potentially melt solder) they need to be disconnected from the knobs instead. However, both heater tubes need to be connected to each other and to the live wire, so this affords us the opportunity to simply connect them together after disconnecting them from the knobs. I ended up using two wires joined together at the power cord's live wire (bottom right) and two blade crimp connectors on the other ends that snapped into the two wires from the top and bottom heater tubes. Please note that for this particular toaster oven you must use the white wire connected to the bottom tube rather than the black wire because the black wire actually has a large diode on it and using that wire will result in sore disappointment when only the top filament turns on!
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Diode.jpg]]
+
+I disconnected the red wire (which runs to a knob) and protected it with a bit of heat shrink tubing. Before soldering the connections it is a good idea to slip the heat shrink tubing over the wires so that you don't bump your head in the wall later!
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Crimp%20Connectors.jpg]]
 
@@ -60,4 +64,6 @@ After all the wiring was complete, test the oven by plugging it directly in to a
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Test%20Setup%201.jpg]]
 
-You're ready to go! Connect your phone to the Reflowduino and start cooking! [Here's a video]() showing it in action.
+You're ready to go! Connect your phone to the Reflowduino and start cooking! Check out these videos showing this setup in action:
+- [Video of the setup and operation]()
+- [Video at the end of the reflow process]()
