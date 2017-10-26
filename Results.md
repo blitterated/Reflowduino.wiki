@@ -26,7 +26,8 @@ In order to test the effects of the gains, I wrote the [PID Test sketch](https:/
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/PID%20Test%201.JPG]]
 
-[[]]
+Using lower P and high D gains surprisingly yielded more overshoot:
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/PID%20Test%202.JPG]]
 
 [[]]
 
