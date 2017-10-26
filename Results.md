@@ -22,3 +22,11 @@ The toaster oven results were much better than the hot plate, mainly because of 
 
 The kink in the graph was because I opened the toaster oven door and the thermocouple moved off the tray (but I put the thermocouple back on; hence, you can see the temperature warm back up shortly after.) I found that opening the door was the best way to cool the oven down at a reasonable rate. The results indicate that this toaster oven isn't capable of heating up the board at 2°C/s with the current configuration. However, so far I'm perfectly happy with its performance, because you can't go wrong with lower temperature change rates! I have yet to try insulating the oven (I probably won't) and moving the drip tray up one notch to the highest position (very close to the top heating filament!) as well as adjusting the PID gains to adjust things like the max overshoot. The max overshoot in this case was 5.75°C which I will try to lower by increasing the derivative gain.
 
+After updating the 
+
+## Conclusions
+The results outlined above indicate that hot plates may not be very suitable for accurate tempertaure control, or at least require testing beforehand to determine the proper compensation amounts and PID gains. Since single-knob hot plates require absolutely no internal tweaking they could be a very cost-effective, compact, and easy solution for reflow control! All you need is some metal object (like a ) to press the thermocouple against the plate.
+
+Toaster ovens are a much better solution when larger size, accuracy, and heating capabilities (rate of temperature increase) are required. They are also quite simple to tweak but require a little more experience and patience. The main goal is to disconnect everything from the neutral and live wires from the power cord and only connect the heater filaments directly to the live wire! Opening the door of the toaster oven after the reflow temperature has been reached is probably necessary to reduce the temperature at a reasonable rate. Insulation might increase the heating performance but the gains may not be worth the trouble!
+
+If you have any inputs, questions, or suggestions, feel free to ask them here on Github! Just open an "issue" and I'll take a look at it as soon as I can. Happy DIY'ing!
