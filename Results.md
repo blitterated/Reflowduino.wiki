@@ -11,14 +11,14 @@ As seen from the data, the temperature actually overshot past 100°C to about 11
 
 ## Toaster Oven Results
 The toaster oven results were much better than the hot plate, mainly because of more responsive heating and cooling compared to the laggy hot plate with extremely high thermal inertia. The thermal profile below was for the test run from the videos in the previous page of this tutorial with the following parameters:
-- T_preheat = 50*C at 2*C/s
-- T_soak = 80*C at 0.7*C/s
-- T_reflow = 100*C at 2*C/s
+- T_preheat = 50°C at 2°C/s
+- T_soak = 80°C at 0.7°C/s
+- T_reflow = 100°C at 2°C/s
 - Preheat PID gains: 100, 0.025, 20
 - Soak PID gains: 300, 0.05, 250
 - Reflow PID gains: 300, 0.05, 350
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Test%20Data%201.JPG]]
 
-The kink in the graph was because I opened the toaster oven door and the thermocouple moved off the tray (but I put the thermocouple back on; hence, you can see the temperature warm back up shortly after.) I found that opening the door was the best way to cool the oven down at a reasonable rate. The results indicate that this toaster oven isn't capable of heating up the board at 2*C/s with the current configuration.  However, so far I'm perfectly happy with its performance, because you can't go wrong with lower temperature change rates! I have yet to try insulating the oven (I probably won't) and moving the drip tray up one notch to the highest position (very close to the top heating filament!) as well as adjusting the PID gains to adjust things like the max overshoot. The max overshoot in this case was 5.75*C which I will try to lower by increasing the derivative gain.
+The kink in the graph was because I opened the toaster oven door and the thermocouple moved off the tray (but I put the thermocouple back on; hence, you can see the temperature warm back up shortly after.) I found that opening the door was the best way to cool the oven down at a reasonable rate. The results indicate that this toaster oven isn't capable of heating up the board at 2°C/s with the current configuration. However, so far I'm perfectly happy with its performance, because you can't go wrong with lower temperature change rates! I have yet to try insulating the oven (I probably won't) and moving the drip tray up one notch to the highest position (very close to the top heating filament!) as well as adjusting the PID gains to adjust things like the max overshoot. The max overshoot in this case was 5.75°C which I will try to lower by increasing the derivative gain.
 
