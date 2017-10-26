@@ -33,7 +33,7 @@ Using a lower P gain decreased overshoot but increased the settling time as expe
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/PID%20Test%203.JPG]]
 
-From these results one may conclude that it might just be easier and more effective to simply compensate for the overshoot by subtracting a constant.
+From these results one may conclude that it might just be easier and more effective to simply compensate for the overshoot by subtracting a constant since the reflow temperature is at the very "tip" of the reflow curve.
 
 
 ## Conclusions
