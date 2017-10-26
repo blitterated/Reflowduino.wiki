@@ -22,7 +22,16 @@ The toaster oven results were much better than the hot plate, mainly because of 
 
 The kink in the graph was because I opened the toaster oven door and the thermocouple moved off the tray (but I put the thermocouple back on; hence, you can see the temperature warm back up shortly after.) I found that opening the door was the best way to cool the oven down at a reasonable rate. The results indicate that this toaster oven isn't capable of heating up the board at 2°C/s with the current configuration. However, so far I'm perfectly happy with its performance, because you can't go wrong with lower temperature change rates! I have yet to try insulating the oven (I probably won't) and moving the drip tray up one notch to the highest position (very close to the top heating filament!) as well as adjusting the PID gains to adjust things like the max overshoot. The max overshoot in this case was 5.75°C which I will try to lower by increasing the derivative gain.
 
-After updating the 
+After doing some more testing I tweaked the PID gains to the following and tried again, this time with a real PCB and surface-mounted resistor inside:
+
+- T_preheat = 50°C at 2°C/s
+- T_soak = 80°C at 0.7°C/s
+- T_reflow = 100°C at 2°C/s
+- Preheat PID gains: 100, 0.025, 20
+- Soak PID gains: 200, 0.05, 300
+- Reflow PID gains: 300, 0.05, 350
+
+The
 
 ## Conclusions
 The results outlined above indicate that hot plates may not be very suitable for accurate tempertaure control, or at least require testing beforehand to determine the proper compensation amounts and PID gains. Since single-knob hot plates require absolutely no internal tweaking they could be a very cost-effective, compact, and easy solution for reflow control! All you need is some metal object (like a ) to press the thermocouple against the plate.
