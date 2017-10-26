@@ -24,14 +24,6 @@ The kink in the graph was because I opened the toaster oven door and the thermoc
 
 After doing some more testing I tweaked the PID gains to the following and tried again, this time with a real PCB and surface-mounted resistor inside:
 
-- T_preheat = 50°C at 2°C/s
-- T_soak = 80°C at 0.7°C/s
-- T_reflow = 100°C at 2°C/s
-- Preheat PID gains: 100, 0.025, 20
-- Soak PID gains: 200, 0.05, 300
-- Reflow PID gains: 300, 0.05, 350
-
-The
 
 ## Conclusions
 The results outlined above indicate that hot plates may not be very suitable for accurate tempertaure control, or at least require testing beforehand to determine the proper compensation amounts and PID gains. Since single-knob hot plates require absolutely no internal tweaking they could be a very cost-effective, compact, and easy solution for reflow control! All you need is some metal object (like a ) to press the thermocouple against the plate.
