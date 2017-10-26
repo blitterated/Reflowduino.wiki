@@ -65,5 +65,5 @@ After all the wiring was complete, test the oven by plugging it directly in to a
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Test%20Setup%201.jpg]]
 
 You're ready to go! Connect your phone to the Reflowduino and start cooking! Check out these videos showing this setup in action:
-- [Video of the setup and operation]()
+- [Video of the setup and operation](https://drive.google.com/file/d/0BwMsfzc9fsFrYXJmQU5iQnloOHM/view?usp=sharing)
 - [Video at the end of the reflow process]()
