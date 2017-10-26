@@ -29,4 +29,4 @@ The results outlined above indicate that hot plates may not be very suitable for
 
 Toaster ovens are a much better solution when larger size, accuracy, and heating capabilities (rate of temperature increase) are required. They are also quite simple to tweak but require a little more experience and patience. The main goal is to disconnect everything from the neutral and live wires from the power cord and only connect the heater filaments directly to the live wire! Opening the door of the toaster oven after the reflow temperature has been reached is probably necessary to reduce the temperature at a reasonable rate. Insulation might increase the heating performance but the gains may not be worth the trouble!
 
-If you have any inputs, questions, or suggestions, feel free to ask them here on Github! Just open an "issue" and I'll take a look at it as soon as I can. Happy DIY'ing!
+If you have any inputs, questions, or suggestions, feel free to ask them here on Github! Just open an "issue" and I'll take a look at it as soon as I can. Enjoy and share your projects with everyone!
