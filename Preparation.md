@@ -31,11 +31,11 @@ The thermocouple measures the temperature inside the oven (yes, very hot!) and n
 - Insert the wires into the screw terminal and secure by tightening the screws
 
 ### Solid-State Relay
-The Reflowduino Pro is equipped with a solid-state relay that operates within a control voltage range of 3-15VDC and can handle up to 25A with proper forced convection cooling. Normally it can handle 10A at 240VAC (or 20V at 120VAC) continuously, which is enough for any appliance in the US since the breakers trip at 15A. If you’re simply happy with this you may skip this section, but feel free to read it to enlarge your noggin!
+The Reflowduino Pro is equipped with a solid-state relay that operates within a control voltage range of 3-15VDC and can handle up to 25A with proper forced convection cooling. Normally it can handle 10A at 240VAC (or 20V at 120VAC) continuously, which is enough for any appliance in the US since the breakers trip at 15A.
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Relay%20Closeup.jpg]]
 
-If you have a Reflowduino Basic and want to interface it with a relay, a good option is [this IoT enclosed relay module](https://www.amazon.com/Iot-Relay-Enclosed-High-power-Raspberry/dp/B00WV7GMA2/ref=sr_1_2?s=electronics&ie=UTF8&qid=1508611825&sr=1-2&keywords=iot+relay) which allows you to simply connect the "RLY+" and "RLY-" pins on the Reflowduino to the control pins on the relay module. However, please note that this module isn't a solid-state relay so it may make clicking sounds every time it switches and is not suitable for fast switching, but you won't need fast switching for a reflow oven due to "thermal inertia" of the resistive heating elements.
+If you have a Reflowduino Basic and want to interface it with a relay, a good option would be the Toasty Relay Module (coming soon!) which allows you to simply connect the "RLY+" and "RLY-" pins on the Reflowduino to the screw terminal on the relay module. However, in the end you're free to choose your own relay!
 
 #### Control Voltage
 If you are selecting your own Solid-State Relay (SSR) you will need to make sure that it can be controlled at low voltages since the Reflowduino operates at 3.3V, especially since most large relays that control mains power (120V/240VAC) don’t operate at low control voltages, especially 3.3V. However, as mentioned in the product overview tutorial you have the option of cutting a trace and soldering a jumper to select 5V instead of 3.3V to control the relay, but you will need to plug in the Reflowduino via micro USB since a LiPo battery alone won’t be sufficient.
