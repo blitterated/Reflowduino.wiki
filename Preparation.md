@@ -1,6 +1,6 @@
 ## Parts List
 You will need the following parts to turn a toaster oven into a PCB reflow oven:
-- Reflowduino Pro **OR** Reflowduino Basic + relay
+- Reflowduino Pro **OR** Reflowduino Basic + relay (which could be the Toasty Relay Module)
 - Optional LiPo battery
 - K-type thermocouple (included with the Reflowduino)
 - Toaster Oven **OR** hot plate
@@ -18,7 +18,7 @@ You will also likely need the following tools:
 
 Below is a description of each item in more detail.
 ### Reflowduino Board
-The easiest way to get started is to use the Reflowduino Pro since it comes with a solid-state relay already mounted, which means the only wiring you need to worry about are two output wires of the relay. However, if you want more flexibility in physical mounting or want a beefier relay you can choose your own and use a Reflowduino Basic instead.
+The easiest way to get started is to use the Reflowduino Basic along with the Toasty Relay Module, which integrates the solid-state relay and the receptacles for easy connection! An alternative is the Reflowduino Pro which has a solid-state relay mounted in a single board, which would allow you to customize a bit more since you do the wiring yourself.
 
 ### Thermocouple
 The thermocouple measures the temperature inside the oven (yes, very hot!) and needs to be a K-type thermocouple.
