@@ -38,7 +38,7 @@ The Reflowduino Pro is equipped with a solid-state relay that operates within a 
 
 If you have a Reflowduino Basic and want to interface it with a relay, a good option would be the Toasty Relay Module (coming soon!) which allows you to simply connect the "RLY+" and "RLY-" pins on the Reflowduino to the screw terminal on the relay module. However, in the end you're free to choose your own relay!
 
-### Relay Type
+#### Relay Type
 The term "solid-state" means that there are no physical, moving parts inside that are making contact, unlike conventional contact relays. Make sure that you choose a solid-state relay because conventional ones will make a clicking sound every time they're switched and are not suitable for high-frequency switching (like PWM applications). Moreover, they have a limited lifetime, especially at higher voltages and switching frequency.
 
 You might also see "opto-isolated" show up in the description, as in the Reflowduino's relay. These relays use an opto-isolator, which is basically a device in which the relay is optically-controlled by an LED that turns on and off. This means that there is physical isolation between the mains voltage (120V/240VAC) and the input control voltage (DC in our case) and therefore increases the level of safety.
