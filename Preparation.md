@@ -1,20 +1,18 @@
 ## Parts List
 You will need the following parts to turn a toaster oven into a PCB reflow oven:
 - Reflowduino Pro **OR** Reflowduino Basic + relay (which could be the Toasty Relay Module)
-- Optional LiPo battery
 - K-type thermocouple (included with the Reflowduino)
+- Reflowduino power source: LiPo battery, 5V micro USB (from a laptop or adapter), or both!
 - Toaster Oven **OR** hot plate
-- A drill and small drill bit (to make a hole for the thermocouple)
+- Screwdriver (for taking the toaster oven apart)
+- Wire cutters and pliers
+- Soldering iron and solder
+- 14-18 AWG wire (stranded wire is easier to deal with)
+- Appropriately-sized heat shrink tubing for insulating wires. Depends on your setup.
+- Optional drill and drill bit to make a hole for the thermocouple
+- Safety glasses (stay safe, we're dealing with mains voltages here!)
+- Gloves (the sheet metal of toaster ovens can be sharp and ridden with screws poking out everywhere!)
 - Smartphone or Bluetooth-enabled device. For now, the app is only for Android. Maybe you all can help me develop apps for other platforms!
-- Some scrap wire (wire size can vary depending on what you're using it for)
-
-You will also likely need the following tools:
-- Soldering iron
-- Solder (do I even need to mention?)
-- Heat shrink tubing (for covering solder joints). Remember, we’re dealing with dangerous mains voltages here!
-- Small flat-head screwdriver (for screw terminals)
-- Pliers
-- Your brain! Please don’t do anything stupid and use common sense…
 
 **Safety Disclaimer:** If you are a beginner in electronics or don't have the proper experience to work with mains voltage, I would suggest that you either don't mess with it, consult a professional, or keep learning until you're proficient enough! I am not liable for any mishaps that may occur due to misuse of the Reflowduino PCB's or its associated components and electrical system (including mains power, breaker panels, etc). Take all safety precautions as necessary. Moreover, it is not recommended that you use the same appliance to reflow PCB's as to cook food for consumption. This may result in food poisoning, especially if you use leaded solder for your PCB's. You are fully responsible for your actions, and perform them at your own risk!
 
