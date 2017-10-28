@@ -14,7 +14,7 @@ These are the standard female headers that you see on Arduino boards and many ot
 ### Stackable Female Headers
 Stackable female headers are the same as the standard female headers above except with much longer pins. This enables them to stick out below the board so that another board with standard female headers can attach to the Reflowduino from below.
 
-[[]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Stacking%20Female%20Header.jpg]]
 
 ## Soldering
 If you're a complete newbie to soldering I would suggest going through [Adafruit's Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering?view=all).
