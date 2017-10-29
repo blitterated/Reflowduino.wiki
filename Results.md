@@ -10,6 +10,7 @@ As seen from the data, the temperature actually overshot past 100°C to about 11
 (As you can see, I didn't bother waiting a day for it to cool back down...) This data proves that this particular hot plate is not suitable for reflow because of its inability to heat up quickly and cool down quickly due to high thermal inertia. For cooking ramen noodles this might be OK, but for us this is a big no no. However, if you end up with a hot plate that exhibits similar thermal characteristics, one thing you might consider doing is to factor in the 13°C overshoot and subtract it from the desired reflow temperature. Although it takes a while to heat up and cool down, you would likely still get a decent reflow job, just much slower (especially the cooling part). For example, after reflow you might want to consider using a pair of tweezers to carefully move the PCB onto another surface to cool instead of waiting an hour for the plate to cool.
 
 ## Toaster Oven Results
+### PID Gain Tests
 The toaster oven results were much better than the hot plate, mainly because of more responsive heating and cooling compared to the laggy hot plate with extremely high thermal inertia. The thermal profile below was for the test run from the videos in the previous page of this tutorial with the following parameters:
 - T_preheat = 50°C at 2°C/s
 - T_soak = 80°C at 0.7°C/s
@@ -35,6 +36,14 @@ Using a lower P gain decreased overshoot but increased the settling time as expe
 
 From these results one may conclude that it might just be easier and more effective to simply compensate for the overshoot by subtracting a constant since the reflow temperature is at the very "tip" of the reflow curve.
 
+### PCB Reflow Test
+Below are a couple closeups (sorry, not very good resolution!) of a board I reflowed using the Reflowduino and low-temperature solder paste with a reflow temperature of 155°C.
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflow%20Results%201.jpg]]
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflow%20Results%202.jpg]]
+
+Note: This board is another project I'm working on, so stay tuned! For now I'll only let you imagine what it is...   :)
 
 ## Conclusions
 The results outlined above indicate that hot plates may not be very suitable for accurate tempertaure control, or at least require testing beforehand to determine the proper compensation amounts and PID gains. Since single-knob hot plates require absolutely no internal tweaking they could be a very cost-effective, compact, and easy solution for reflow control! All you need is some metal object (like a wrench socket) to press the thermocouple against the plate.
