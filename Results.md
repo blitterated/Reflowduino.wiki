@@ -37,7 +37,7 @@ Using a lower P gain decreased overshoot but increased the settling time as expe
 From these results one may conclude that it might just be easier and more effective to simply compensate for the overshoot by subtracting a constant since the reflow temperature is at the very "tip" of the reflow curve.
 
 ### PCB Reflow Test
-Below are a couple closeups (sorry, not very good resolution!) of a board I reflowed using the Reflowduino and low-temperature solder paste with a reflow temperature of 155°C.
+Below are a couple closeups (sorry, not very good resolution!) of a board I reflowed using the Reflowduino and some low-temperature solder paste with the reflow temperature set to 155°C (this particular solder paste seems to reflow at a lower temperature than the typical 165°C recommended, and I observed that reflow movement started to occur at around 125°C rather than at the advertised 138°C "melting temperature"). The solder joints were perfect, and I couldn't have asked for anything better!
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflow%20Results%201.jpg]]
 
