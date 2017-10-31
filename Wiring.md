@@ -64,6 +64,10 @@ After all the wiring was complete, test the oven by plugging it directly in to a
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Test%20Setup%201.jpg]]
 
+If you are concerned about any temperature error that may be associated with simply holding the thermocouple against the door, you can simply use a scrap PCB with a couple holes (or you can drill them yourself since it's scrap anyway) and thread the thermocouple into the holes so that the tip ends up in one hole, then just place the PCB alongside the one you are reflowing. This ensures a more comparable temperature reference.
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Thermocouple%20Scrap%20PCB.jpg]]
+
 You're ready to go! Connect your phone to the Reflowduino and start cooking! Check out these videos showing this setup in action:
 - [Video of the setup and operation](https://drive.google.com/file/d/0BwMsfzc9fsFrYXJmQU5iQnloOHM/view?usp=sharing)
 - [Video at the end of the reflow process](https://drive.google.com/file/d/0BwMsfzc9fsFrb0xDSVFvcFBlbVU/view?usp=sharing)
