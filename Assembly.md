@@ -7,7 +7,7 @@ These are the most common types of headers and they allow you to easily connect 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Male%20Header.jpg]]
 
 ### Standard Female Headers
-These are the standard female headers that you see on Arduino boards and many other boards that accommodate the male headers described above. These are useful if you want to quickly connect dupont wires to the Reflowduino or for allowing shields to be placed on top of the Reflowduino.
+These are the standard female headers that you see on Arduino boards and many other boards that accommodate the male headers described above. These are useful if you want to quickly connect dupont wires to the Reflowduino or for allowing shields to be placed on top of the Reflowduino. You can buy a [female header kit](https://www.botletics.com/products/female-header-kit) that is recommended for the Reflowduino.
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Female%20Header.jpg]]
 
