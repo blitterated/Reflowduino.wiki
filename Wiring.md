@@ -23,7 +23,7 @@ In order to keep the thermocouple pressed against the hot plate, I used a large 
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Hot%20Plate%20Thermocouple%20Setup.jpg]]
 
-[This video](https://drive.google.com/file/d/0BwMsfzc9fsFrZnFWLVlTOTRBLWs/view?usp=sharing) shows the app collecting and graphing the data via Bluetooth.
+[This video](https://youtu.be/OIMEg2vb6LM) shows the app collecting and graphing the data via Bluetooth.
 
 ### Toaster Oven Wiring
 Toaster ovens are a little harder to work with (but not much harder) than hot plates since they have multiple knobs and these knobs don't only control temperature. Also, depending on if your controller is going to be inside the toaster oven enclosure you might want to drill a hole for the thermocouple to be routed to the inside the oven. Let's take a look!
