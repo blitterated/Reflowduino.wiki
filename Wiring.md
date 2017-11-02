@@ -69,5 +69,5 @@ If you are concerned about any temperature error that may be associated with sim
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Thermocouple%20Scrap%20PCB.jpg]]
 
 You're ready to go! Connect your phone to the Reflowduino and start cooking! Check out these videos showing this setup in action:
-- [Video of the setup and operation](https://drive.google.com/file/d/0BwMsfzc9fsFrYXJmQU5iQnloOHM/view?usp=sharing)
-- [Video at the end of the reflow process](https://drive.google.com/file/d/0BwMsfzc9fsFrb0xDSVFvcFBlbVU/view?usp=sharing)
+- [Video of the setup and operation](https://www.youtube.com/watch?v=OXjTNS_xO2s)
+- [Video at the end of the reflow process](https://youtu.be/5gSx9lT3iEM)
