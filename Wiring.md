@@ -39,7 +39,7 @@ and max out the timer!
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Bottom%20Knob.jpg]]
 
-This works because in this setting the toaster will always be on if you plug it directly into the wall and the Reflowduino will just be allowing it turn on or remain off.
+This works because in this setting the toaster will always be on if you plug it directly into the wall and the Reflowduino will just be allowing it turn on or remain off. If this is going to be permanent, glue the knobs if you need to!
 
 #### The Hard Way
 If the "click-click-click" of the timer annoys the daylights out of you or if you would like to fit all the electronics inside the oven and retrofit the knobs with space-age controls, feel free to take the oven apart. If you go this route you might also want to drill a hole for the thermocouple to be routed to the inside the oven. Anyway, let's take a look!
