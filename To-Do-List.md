@@ -7,4 +7,5 @@ Here is a list of improvements, new features, or add-ons that I am envisioning w
 - Add Google Spreadsheets or Fusion Tables functionality to the Reflowduino Android App
 - iOS app
 - Windows app that smoothly graphs the temperature values in real time via Bluetooth
+- Fritzing library
 - 3D printed enclosure? I'm open to suggestions!
