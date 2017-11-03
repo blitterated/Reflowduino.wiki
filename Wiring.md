@@ -26,7 +26,23 @@ In order to keep the thermocouple pressed against the hot plate, I used a large 
 [This video](https://youtu.be/OIMEg2vb6LM) shows the app collecting and graphing the data via Bluetooth.
 
 ### Toaster Oven Wiring
-Toaster ovens are a little harder to work with (but not much harder) than hot plates since they have multiple knobs and these knobs don't only control temperature. Also, depending on if your controller is going to be inside the toaster oven enclosure you might want to drill a hole for the thermocouple to be routed to the inside the oven. Let's take a look!
+#### The Easy Way
+Fortunately the same knob hack works with toaster ovens! You can simply max out the temperature knob,
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Top%20Knob.jpg]]
+
+turn the cook setting to "Bake" (which means top and bottom filaments will be on),
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Middle%20Knob.jpg]]
+
+and max out the timer!
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Bottom%20Knob.jpg]]
+
+This works because in this setting the toaster will always be on if you plug it directly into the wall and the Reflowduino will just be allowing it turn on or remain off.
+
+#### The Hard Way
+If the "click-click-click" of the timer annoys the daylights out of you or if you would like to fit all the electronics inside the oven and retrofit the knobs with space-age controls, feel free to take the oven apart. If you go this route you might also want to drill a hole for the thermocouple to be routed to the inside the oven. Anyway, let's take a look!
 
 Here's how my toaster oven looks like on when placed up-side-down on the table:
 
