@@ -12,6 +12,9 @@ That being said, DIY away my friends... have fun and stay safe!
 
 ## Tech Specs
 The Reflowduino comes in two varieties, the Reflowduino Basic which doesn’t include a solid-state relay (think Arduino Uno form factor), and Reflowduino Pro, which has a solid-state relay already mounted on-board. Below are some quick technical specifications for the Reflowduino:
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflowduino%20Annotated%20Diagram.png]]
+
 - **ATmega32u4:** This nifty little microcontroller is the same powerful brains of the well-known Arduino Leonardo with USB-to-serial conversion all handled inside the chip! The board operates at 3.3V, not 5V, so please use level shifters if you are interfacing the Reflowduino with 5V logic!
 - **Micro USB Connector:** A micro USB powers the board, charges a LiPo battery (if it's there), and can also be used to program the board.
 - **Resettable Fuse:** The Reflowduino uses a resettable PTC fuse rated at 750mA to protect your board from drawing more than that amount of current from the USB port! Simply removing the short (assuming this was causing the problem) will "reset" the fuse back to normal!
