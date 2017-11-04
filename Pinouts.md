@@ -73,6 +73,10 @@ There are several user-configurable solder jumpers and traces on the Reflowduino
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Screw%20Terminal%20Closeup.jpg]]
 
+- **Battery Connector** - Next to the screw terminal is a 2mm JST-PH for the LiPo battery. The Reflowduino will work with standard LiPo batteries with JST connectors like from Sparkfun or Adafruit. If you order batteries from other suppliers always check to make sure the polarity is correct. The positive wire should be on the left side and negative on the right when plugged into the JST connector.
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Battery%20Connector%20Closeup.jpg]]
+
 - **Relay Control Pads** - On the right side of the board are two pads labeled "RLY+" and "RLY-". These are the control pins of the solid state relay on the Reflowduino Pro. If you have a Reflowduino Basic, these pins can be connected to the control pins of a relay with the proper polarity.
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Relay%20Pads%20Closeup.jpg]]
