@@ -3,7 +3,13 @@ The only thing you need to do to control the oven is connect the two relay outpu
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/General%20Wiring%20Diagram.jpg]]
 
-Please note that this control scheme is exactly the same for hot plates. Also, for the Reflowduino Basic you will have to connect an external relay to the relay control pads on the Reflowduino.
+Please note that this control scheme is exactly the same for hot plates. For the Reflowduino Basic you will have to connect an external solid-state relay to the relay control pads on the Reflowduino:
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflowduino%20Basic%20Wiring.JPG]]
+
+Since the Reflowduino Pro already has a solid-state relay on-board, you have one less piece to worry about:
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflowduino%20Pro%20Wiring.JPG]]
 
 **IMPORTANT DISCLAIMER:** Again, if you don't know what you're doing, please do not attempt this! All actions are are you own risk. It is not recommended to use this setup for extended usage and this was used for demonstration purposes only! If you attempt this project please solder the wires and use proper insulation and take proper safety precautions like certified safety glasses and gloves. Never adjust wiring with the power cord plugged in!
 
