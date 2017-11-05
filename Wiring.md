@@ -23,7 +23,7 @@ Here's a closeup of part of the wiring:
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Hot%20Plate%20Demo%20Setup%20Closeup.jpg]]
 
-If you are using the Reflowduino Basic along with the Toasty Relay Module you simply only have to plug in the hot plate's power cord into one of the provided receptacles; solder wires from the Reflowduino's "RLY+" and "RLY-" pads and secure them in the relay module's screw terminals; and finally, plug in the relay module itself and turn the switch on!
+If you are using the Reflowduino Basic along with the Solid-State Sidekick you simply only have to plug in the hot plate's power cord into one of the provided receptacles; solder wires from the Reflowduino's "RLY+" and "RLY-" pads and secure them in the relay module's screw terminals; and finally, plug in the relay module itself and turn the switch on!
 
 In order to keep the thermocouple pressed against the hot plate, I used a large wrench socket which I placed on top of the metal thermocouple tip. This turned out to work quite well. However, a more permanent solution would be to drill a hole and fasten the thermocouple with a metal shim attached to the hot plate using a screw.
 
