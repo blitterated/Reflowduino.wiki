@@ -93,3 +93,4 @@ If you are concerned about any temperature error that may be associated with sim
 You're ready to go! Connect your phone to the Reflowduino and start cooking! Check out these videos showing this setup in action:
 - [Video of the setup and operation](https://www.youtube.com/watch?v=OXjTNS_xO2s)
 - [Video at the end of the reflow process](https://youtu.be/5gSx9lT3iEM)
+- [Video of the Sidekick module setup](https://youtu.be/cAFZDh8O1gA)
