@@ -39,6 +39,8 @@ The Reflowduino Pro is equipped with a solid-state relay that operates within a 
 
 If you have a Reflowduino Basic and want to interface it with a relay, a good option would be the [Solid-State Sidekick](https://www.botletics.com/products/) which allows you to simply connect the "RLY+" and "RLY-" pins on the Reflowduino to the screw terminal on the relay module and plug in the controlled appliance. However, in the end you're free to choose your own relay!
 
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%20Module%20Ortho%20View.jpg]]
+
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%20Annotated%20Picture.JPG]]
 
 #### Relay Type
