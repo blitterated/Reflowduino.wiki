@@ -1,8 +1,7 @@
 ## Overview
-The Reflowduino is an all-in-one Arduino-compatible controller board that can easily transform a toaster oven into a reflow oven for much less the price! It sports a versatile ATmega32u4 microprocessor with micro USB programming interface, an integrated MAX31855 K-type thermocouple interface with noise filtering, Bluetooth Low Energy (BLE 4.0) for easy pairing with a mobile device, LiPo battery charging and status indication, an optional solid-state relay, and buzzer for playing your favorite Star Wars theme song.
-Better yet, all of this is completely open-source for all to enjoy, including EAGLE PCB files, Arduino IDE example code, sample Android app for Bluetooth control, and a full tutorial on how to modify a toaster oven to start cookin’!
+The Reflowduino is an all-in-one Arduino-compatible controller board that can easily transform a toaster oven into a reliable reflow oven! It sports a versatile ATmega32u4 microprocessor with micro USB programming interface, an integrated MAX31855 K-type thermocouple interface with noise filtering, Bluetooth Low Energy (BLE 4.0) for easy pairing with a mobile device, LiPo battery charging and status indication, an optional solid-state relay, and buzzer for playing your favorite melodies. Better yet, all of this is completely open-source for all to enjoy, including EAGLE PCB files, Arduino IDE example code, sample Android app for Bluetooth control, and a full tutorial on how to modify a toaster oven to start cookin’!
 
-Order your own Reflowduino [here](https://www.botletics.com/products/reflowduino)!
+Order your own Reflowduino [here](https://www.botletics.com/products/)!
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Right%20Side%20View%201.jpg]]
 
@@ -10,7 +9,7 @@ Order your own Reflowduino [here](https://www.botletics.com/products/reflowduino
 
 That being said, DIY away my friends... have fun and stay safe!
 
-## Tech Specs
+## Reflowduino Tech Specs
 The Reflowduino comes in two varieties, the Reflowduino Basic which doesn’t include a solid-state relay (think Arduino Uno form factor), and Reflowduino Pro, which has a solid-state relay already mounted on-board. Below are some quick technical specifications for the Reflowduino:
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflowduino%20Annotated%20Diagram.png]]
@@ -32,3 +31,14 @@ The Reflowduino comes in two varieties, the Reflowduino Basic which doesn’t in
 - **Customization:** Since the Reflowduino can be used like any other Arduino-compatible development board, you can add shields, sensors, LED's, displays, and more, and Bluetooth makes this especially versatile to interface with your phone or computer. Tinker away and be sure to share your cool projects with everyone!
 - **Solid-State Sidekick Relay Module:** The Solid-State Sidekick allows you to control almost any appliance simply by plugging in the appliance into the module and attaching the "RLY+" and "RLY-" control wires via the screw terminals. However, for toaster ovens you will need to make sure the knobs are set properly in order to control it without tweaking the wiring!
 - **Documentation:** I'm a huge fan of detailed documentation, so I've prepared a comprehensive wiki and all the resources you'll need: electrical schematics, EAGLE PCB files, example Arduino IDE code, an open-source Android demo app using Thunkable (a free block-based app builder), starter guides for transforming your toaster oven with Reflowduino, and more!
+
+## Solid-State Sidekick
+The Solid-State Sidekick Relay Module ("Sidekick" for short) is a solid-state relay module that allows for quick and easy control of almost any AC appliance, including toaster ovens, hot plates, AC lighting, and motors. Simply plug the appliance into the Sidekick, plug the Sidekick into the wall with the included C13 power cable, and connect the two relay input wires to the Reflowduino. The low-voltage relay input makes the Sidekick microcontroller-friendly for use with any 3.3V or 5V microcontroller, so it will definitely work with other projects as well!
+
+## Sidekick Tech Specs
+
+- **Relay control voltage:** 3-15VDC, perfect for any 3.3V or 5V microcontrollers! (Note: this is the same relay as on the Reflowduino Pro). A screw terminal allows for easy and secure connection of the two control wires.
+- **Output rating:** 12-280VAC output voltage range with current rating of 25A/240VAC (max spec with convection cooling), 10A/240VAC typical, or 20A/120VAC (good for any home appliance in the USA).
+- **Module power:** Accepts a standard C13 power cord (included) that plugs in to the matching C14 connected on-board while the other end plugs directly into a wall outlet. The device connects the ground pin for safety.
+Appliance power: There is a standard NEMA outlet for the controlled appliance. The appliance is only switched on when the relay is activated.
+- **Power switch:** The module has a power switch that shuts off or enables the whole shebang.
