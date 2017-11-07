@@ -37,7 +37,9 @@ The Reflowduino Pro is equipped with a solid-state relay that operates within a 
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Relay%20Closeup.jpg]]
 
-If you have a Reflowduino Basic and want to interface it with a relay, a good option would be the Solid-State Sidekick which allows you to simply connect the "RLY+" and "RLY-" pins on the Reflowduino to the screw terminal on the relay module. However, in the end you're free to choose your own relay!
+If you have a Reflowduino Basic and want to interface it with a relay, a good option would be the Solid-State Sidekick which allows you to simply connect the "RLY+" and "RLY-" pins on the Reflowduino to the screw terminal on the relay module and plug in the controlled appliance. However, in the end you're free to choose your own relay!
+
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%20Annotated%20Picture.JPG]]
 
 #### Relay Type
 The term "solid-state" means that there are no physical, moving parts inside that are making contact, unlike conventional contact relays. Make sure that you choose a solid-state relay because conventional ones will make a clicking sound every time they're switched and are not suitable for high-frequency switching (like PWM applications). Moreover, they have a limited lifetime, especially at higher voltages and switching frequency.
