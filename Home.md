@@ -37,6 +37,8 @@ The Solid-State Sidekick Relay Module ("Sidekick" for short) is a solid-state re
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%201.jpg]]
 
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%202.jpg]]
+
 ## Sidekick Tech Specs
 
 - **Relay control voltage:** 3-15VDC, perfect for any 3.3V or 5V microcontrollers! (Note: this is the same relay as on the Reflowduino Pro). A screw terminal allows for easy and secure connection of the two control wires.
