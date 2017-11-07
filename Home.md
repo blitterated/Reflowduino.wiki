@@ -37,7 +37,7 @@ The Solid-State Sidekick Relay Module ("Sidekick" for short) is a solid-state re
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%201.jpg]]
 
-[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%202.jpg]]
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%20Annotated%20Picture.JPG]]
 
 ## Sidekick Tech Specs
 
