@@ -90,7 +90,7 @@ Bingo!!! Time to start cookin'!
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Oven%20Drip%20Tray%20Out%20with%20PCB.jpg]]
 
 #### Oven Insulation
-Some people retrofit their ovens with thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). However, although this will allow your toaster oven to heat up quicker it will retain the heat and therefore cool down more slowly. This will save energy but may not be desirable because it might take ages for it to cool down! I personally wouldn't bother with the insulation but let me know if I'm wrong.
+Some people retrofit their ovens with thermal insulation like fiberglass blankets placed around the oven cage when you take the oven apart, or some aluminum foil on the door (with a slot to peer through). This will allow your toaster oven to heat up quicker since it will retain the heat, but this also means it will cool down more slowly so you might have more temperature overshoot without opening the oven door fast enough!
 
 ### Hot Plate
 Instead of using a toaster oven you might choose a hot plate! These are even less expensive than toaster ovens and are very compact so they might be just what you want, and the control principle is exactly the same. However, these plates may not be suitable for temperature control due to high thermal mass of the plate. I personally tested the Reflowduino with [this Aroma hotplate](https://www.amazon.com/gp/product/B0007QCRNU/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) which I bought for only a little over $18 on Amazon. (NOTE: Please see the test results for this hot plate [here](https://github.com/botletics/Reflowdiuno/wiki/Results) to decide if this is OK for your application because it is not capable of heating up or cooling down quickly) This particular hot plate is 120V/1000W so it draws about 8.3A of current.
@@ -99,3 +99,6 @@ Instead of using a toaster oven you might choose a hot plate! These are even les
 (Note: this picture is from the seller)
 
 When selecting a hot plate it is a good idea to select one that has a flat, uniform surface as much as possible. Most hot plates have a small circular part in the middle of the plate that is slightly recessed. Try to get one that minimizes this recessed region so that you can have a larger usable area to place your PCB's on. Also, the simpler the better! Try to get one that only has a single knob. Other than that, most hot plates should work!
+
+### Other
+Some people (like "Winston" on [this Hackaday post](https://hackaday.com/2017/11/07/hackaday-prize-entry-reflowduino-the-open-source-reflow-oven-controller/#comments)) have used [electric skillets](https://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=electric+skillet) which actually sounds like a great idea (at least better than a hot plate) because it has both a flat surface and you can even cover the top to let it simmer! If anyone has more specifics on this, feel free to share!
