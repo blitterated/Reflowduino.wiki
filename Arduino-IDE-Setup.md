@@ -16,7 +16,7 @@ For the Reflowduino Demo code you will need a couple libraries:
 - [MAX31855 Library](https://github.com/adafruit/Adafruit-MAX31855-library)
 - [Arduino PID Library](https://github.com/br3ttb/Arduino-PID-Library)
 
-Click on the links above to open the Github pages of each library and click "Cone or download" and "Download ZIP"
+Click on the links above to open the Github pages of each library and click "Clone or download" and "Download ZIP"
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Github%20Screenshot%201.png]]
 
