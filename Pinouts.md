@@ -81,6 +81,6 @@ There are several user-configurable solder jumpers and traces on the Reflowduino
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Relay%20Pads%20Closeup.jpg]]
 
-- **Relay Output Pads** - On the Reflowduino Pro there are two pads for soldering wires to the output of the solid-state relay. Please note that the relay in the picture below is the version with zero-crossing (PF240D25), but the version with random turn-on (PF240D25R) will normally be shipped with the Reflowduino Pro.
+- **Relay Output Pads** - On the Reflowduino Pro there are also two pads for soldering wires to the output of the solid-state relay! Note that in the latest version of Reflowduino the pads are physically separated by a cutout in the PCB for greater safety.
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Rear%20View%201.jpg]]
