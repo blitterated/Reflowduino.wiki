@@ -41,8 +41,8 @@ The Solid-State Sidekick Relay Module ("Sidekick" for short) is a solid-state re
 
 ## Sidekick Tech Specs
 
-- **Relay control voltage:** 3-15VDC, perfect for any 3.3V or 5V microcontrollers! (Note: this is the same relay as on the Reflowduino Pro). A screw terminal allows for easy and secure connection of the two control wires.
-- **Output rating:** 12-280VAC output voltage range with current rating of 25A/240VAC (max spec with convection cooling), 10A/240VAC typical, or 20A/120VAC (good for any home appliance in the USA).
-- **Module power:** Accepts a standard C13 power cord (included) that plugs in to the matching C14 connected on-board while the other end plugs directly into a wall outlet. The device connects the ground pin for safety.
+- **Relay control voltage:** 3-15VDC, perfect for any 3.3V or 5V microcontrollers! Note: the Sidekick uses the same solid-state relay that is on the Reflowduino Pro and a screw terminal allows for easy and secure connection of the two control wires.
+- **Output rating:** 12-280VAC output voltage range with current rating of 25A/240VAC (max spec with convection cooling), 10A/240VAC typical, or 20A/120VAC (good for any home appliance in the US).
+- **Module power:** Accepts a standard C13 power cord (included) that plugs in to the matching C14 connector on-board while the other end plugs directly into a wall outlet. The device connects the ground pin for safety.
 - **Appliance power:** There is a standard NEMA outlet for the controlled appliance. The appliance is only switched on when the relay is activated (and when the power switch is on of course).
 - **Power switch:** The module has a power switch that shuts off or enables the whole shebang.
