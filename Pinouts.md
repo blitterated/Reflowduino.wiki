@@ -35,7 +35,7 @@ The Reflowduino's ATmega32u4 runs on 3.3V logic, so make sure not to exceed 3.3V
 
 ## Config Jumpers
 There are several user-configurable solder jumpers and traces on the Reflowduino which are listed below:
-- **Charge Current** - Bridge this solder jumper with solder to set the LiPo charging current to 500mA instead of 250mA (default)
+- **Charge Current** - Bridge this solder jumper with solder to set the LiPo charging current to 500mA instead of 250mA (default). However, please note that your LiPo should be at least 500mAH capacity if you charge it at 500mA.
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Current%20Setter%20Closeup.jpg]]
 
