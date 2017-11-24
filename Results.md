@@ -43,8 +43,6 @@ Below are a couple closeups (sorry, not very good resolution!) of a board I refl
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflow%20Results%202.jpg]]
 
-Note: This board is another project I'm working on, so stay tuned! For now I'll only let you imagine what it is...   :)
-
 ## Conclusions
 The results outlined above indicate that hot plates may not be very suitable for accurate tempertaure control, or at least require testing beforehand to determine the proper compensation amounts and PID gains. Since single-knob hot plates require absolutely no internal tweaking they could be a very cost-effective, compact, and easy solution for reflow control! All you need is some metal object (like a wrench socket) to press the thermocouple against the plate.
 
