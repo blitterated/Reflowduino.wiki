@@ -53,12 +53,8 @@ Now that everything's set up, go back to the Bluetooth LE Lab window and under t
 
 [[]]
 
-Next, type any letter in the "Writing" field and press "Write" to send the letter to the Reflowduino!
+Next, type any letter in the "Writing" field and press "Write" to send the letter to the Reflowduino! In the serial monitor you should see the letter appear and the log at the very bottom of the Bluetooth LE Lab application should say "Successful write".
 
 [[]]
 
-In the serial monitor you should see the letter appear:
-
-[[]]
-
-Experiment with different things and have fun!
+Write "H" to turn the red LED on, and "L" to turn it off, and experiment to your heart's content!
