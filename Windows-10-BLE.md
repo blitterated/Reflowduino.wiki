@@ -50,4 +50,6 @@ Now that everything's set up, go back to the Bluetooth LE Lab window and under t
 
 [[https://github.com/botletics/Reflowduino/blob/master/Media/BLE%20Communication%20Success.png]]
 
+(Note: to make the image bigger, right click the image and click "Open image in new tab")
+
 Write "H" to turn the red LED on, and "L" to turn it off, and experiment to your heart's content!
