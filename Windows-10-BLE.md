@@ -30,7 +30,7 @@ You should now see the Reflowduino appear in the list of "Other devices":
 
 [[]]
 
-## Installing BLE Application
+## Windows BLE Application
 Unfortunately by default we can't just create a Bluetooth COM port and talk with the module directly as we could do with traditional Bluetooth 2.0. Instead, we need to get a program that scans and connects to nearby BLE devices. A nice free one I found that works is [Bluetooth LE Lab](https://www.microsoft.com/en-us/store/p/bluetooth-le-lab/9n6jd37gwzc8) which has a clean interface and works great! Open the link in Microsoft Store, download and install it, and open it. You should be greeted by a screen that shows the Reflowduino.
 
 [[]]
@@ -39,5 +39,26 @@ Select the Reflowduino and you will see a list of services and characteristics. 
 
 [[]]
 
+Optionally at the top right you can rename the characteristic to something like "TX/RX" to make it easier to identify in the future:
 
+[[]]
 
+Now you're ready to start communicating with the Reflowduino via Bluetooth, but let's get some stuff set up on the Reflowduino board first so that we can verify that the two parties are actually communicating!
+
+## Reflowduino Setup
+Open the code ["BT_PC_Control"]() example sketch and upload it to the Reflowduino. After it uploads, open the serial monitor on the appropriate COM port. This code reads incoming data from the Reflowduino's BLE module and writes it in the serial monitor. You can also send "H" and "L" to turn on/off the red debug LED.
+
+## Connect and start communicating!
+Now that everything's set up, go back to the Bluetooth LE Lab window and under the characteristic mentioned earlier, make sure "UTF8" or "UTF16" is select, not "Auto":
+
+[[]]
+
+Next, type any letter in the "Writing" field and press "Write" to send the letter to the Reflowduino!
+
+[[]]
+
+In the serial monitor you should see the letter appear:
+
+[[]]
+
+Experiment with different things and have fun!
