@@ -43,7 +43,7 @@ Optionally at the top right you can rename the characteristic to something like 
 Now you're ready to start communicating with the Reflowduino via Bluetooth, but let's get some stuff set up on the Reflowduino board first so that we can verify that the two parties are actually communicating!
 
 ## Reflowduino Setup
-Open the code ["BT_PC_Control"]() example sketch and upload it to the Reflowduino. After it uploads, open the serial monitor on the appropriate COM port. This code reads incoming data from the Reflowduino's BLE module and writes it in the serial monitor. You can also send "H" and "L" to turn on/off the red debug LED.
+Open the code ["Bluetooth_PC_Control"](https://github.com/botletics/Reflowduino/tree/master/Example%20Code/Bluetooth_PC_Control) example sketch and upload it to the Reflowduino. After it uploads, open the serial monitor on the appropriate COM port. This code reads incoming data from the Reflowduino's BLE module and writes it in the serial monitor. You can also send "H" and "L" to turn on/off the red debug LED.
 
 ## Connect and start communicating!
 Now that everything's set up, go back to the Bluetooth LE Lab window and under the characteristic mentioned earlier, make sure "UTF8" or "UTF16" is select, not "Auto". Next, type any letter in the "Writing" field and press "Write" to send the letter to the Reflowduino! In the serial monitor you should see the letter appear and the log at the very bottom of the Bluetooth LE Lab application should say "Successful write".
