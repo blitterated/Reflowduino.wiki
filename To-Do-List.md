@@ -2,10 +2,9 @@ Here is a list of improvements, new features, or add-ons that I am envisioning w
 
 ## Improvements
 - Arduino code for LCD display shields with buttons for standalone or Bluetooth operation
-- Add Google Spreadsheets or Fusion Tables functionality to the Reflowduino Android App
+- Open-source PC app that smoothly graphs the temperature values in real time via Bluetooth
+- Add Google Spreadsheets or Fusion Tables functionality to the Reflowduino Android App?
 - Make the Android app graph smoothly update in real time instead of refreshing the entire screen every time it graphs data
-- iOS app
-- Windows app that smoothly graphs the temperature values in real time via Bluetooth
 - Fritzing library
 - 3D printed enclosure? I'm open to suggestions!
 
