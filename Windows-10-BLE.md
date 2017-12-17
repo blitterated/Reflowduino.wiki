@@ -1,4 +1,4 @@
-In this section we will be experimenting with how to communicate with your BLE device with a Windows computer that has built-in Bluetooth 4.0. I've personally tested this with an Asus UX303LN laptop that has Bluetooth 4.0. If you have a PC without built-in Bluetooth you can get a cheap BT 4.0 dongle on Amazon for around $5.
+In this section we will be experimenting with how to communicate with Reflowduino using a Windows computer that has built-in Bluetooth 4.0. I've personally tested this with an Asus UX303LN laptop that has Bluetooth 4.0. If you have a PC without built-in Bluetooth you can get a cheap BT 4.0 dongle on Amazon for around $5.
 
 ## Turn on Bluetooth
 This is pretty obvious, but don't forget to do it! To turn on Bluetooth in Windows go to the task bar at the bottom right, click the little "expand" arrow and double click the Bluetooth icon.
