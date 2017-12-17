@@ -6,7 +6,6 @@ Here is a list of improvements, new features, or add-ons that I am envisioning w
 - Add Google Spreadsheets or Fusion Tables functionality to the Reflowduino Android App?
 - Make the Android app graph smoothly update in real time instead of refreshing the entire screen every time it graphs data
 - Fritzing library
-- 3D printed enclosure? I'm open to suggestions!
 
 ## Known Issues
 - Sometimes the Android app will have a runtime error when clicking the "START" button to initiate the reflow process. The user then has to restart the app
