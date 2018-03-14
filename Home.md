@@ -1,7 +1,7 @@
 ## Overview
 The Reflowduino is an all-in-one Arduino-compatible controller board that can easily transform a toaster oven into a reliable reflow oven! It sports a versatile ATmega32u4 microprocessor with micro USB programming interface, an integrated MAX31855 K-type thermocouple interface with noise filtering, Bluetooth Low Energy (BLE 4.0) for easy pairing with a mobile device, LiPo battery charging and status indication, an optional solid-state relay, and buzzer for playing your favorite melodies. Better yet, all of this is completely open-source for all to enjoy, including EAGLE PCB files, Arduino IDE example code, sample Android app for Bluetooth control, and a full tutorial on how to modify a toaster oven to start cookin’!
 
-Order your own Reflowduino [here](https://www.botletics.com/products/)!
+[Order your own Reflowduino here](https://www.botletics.com/products/) or a [complete reflow control kit here](https://www.botletics.com/products/reflow-control-kit)!
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Right%20Side%20View%201.jpg]]
 
