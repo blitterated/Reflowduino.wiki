@@ -3,6 +3,8 @@ The Reflowduino is an all-in-one Arduino-compatible controller board that can ea
 
 With the onset of the ESP32 craze I also created an ESP32 "backpack" module that plugs into [this common "DOIT" ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) to give it convenient thermocouple and relay interface for easy reflow control while still communicating over Bluetooth Low Energy, but this time using the ESP32's built-in Bluetooth.
 
+[[https://github.com/botletics/Reflowduino/blob/master/Media/Reflowduino32%20Board%20on%20DOIT%20ESP32.jpg]]
+
 [Order your own Reflowduino here](https://www.botletics.com/products/reflowduino) or a [complete reflow control kit here](https://www.botletics.com/products/reflow-control-kit)!
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Right%20Side%20View%201.jpg]]
