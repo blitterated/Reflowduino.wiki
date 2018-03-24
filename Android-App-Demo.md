@@ -1,7 +1,7 @@
 Please note that this app is only for Android! Sorry iOS users, an iOS version may be developed later though!
 
 ## Installing the App
-- Perhaps the easiest way to install the app is to email the [app APK file](https://github.com/botletics/Reflowdiuno/blob/master/Mobile%20App/Android/Reflowduino.apk) to yourself
+- Perhaps the easiest way to install the app is to email the [appropriate app APK file](https://github.com/botletics/Reflowduino/tree/master/Mobile%20App/Android) to yourself. The only difference between the Reflowduino and Reflowduino32 apps is that they have different Bluetooth UUID's for the different hardware.
 - On the target mobile device, click the file to download it, and Android should automatically prompt you to install it. If not, find it with your mobile device's file explorer. Click "Install" and accept the agreement that the app needs to access files, etc. because it can save data to your phone and connect to Bluetooth.
 - After installing, open the app and it will prompt you to turn on Bluetooth if you don't already have it on.
 
