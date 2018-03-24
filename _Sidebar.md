@@ -17,9 +17,13 @@
 # Software
 [[Arduino IDE Setup]]
 
+[[ESP32 Arduino Setup]]
+
 [[Android App Demo]]
 
 [[Reflowduino Demo]]
+
+[[ESP32 Reflowduino32 Demo]]
 
 [[Windows 10 BLE]]
 
