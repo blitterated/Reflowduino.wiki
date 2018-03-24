@@ -23,6 +23,8 @@ Please note that this app is only for Android! Sorry iOS users, an iOS version m
 - Note that the app will still be running and connected to Bluetooth if you turn your phone off (but without closing the app)
 
 ## Importing Data to Excel
+**NOTE:** This feature is not yet available for the ESP32, although it is possible for it to act as an HID device.
+
 Graphing the data and seeing how the reflow curve looks like is something I'm sure many of you would be curious about! Fortunately it's quite easy to do.
 
 - First of all, locate the file "ReflowduinoData.txt" on your phone. It should be either in internal storage or your SD card
