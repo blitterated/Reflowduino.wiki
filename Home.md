@@ -17,11 +17,14 @@ With the onset of the ESP32 craze I also created an ESP32 "backpack" module that
 [[https://github.com/botletics/Reflowduino/blob/master/Media/Reflowduino32%20Board%20on%20DOIT%20ESP32.jpg]]
 
 ### Sidekick Relay Module
-To make it super easy to control practically any high-power AC appliance I also designed a high-power solid-state relay module which I fondly dubbed the "Sidekick" because it perfectly complements the Reflowduino or Reflowduino32 boards for reflow applications. More specs below!
+To make it super easy to control practically any high-power AC appliance I also designed a high-power solid-state relay module which I fondly dubbed the "Sidekick" because it perfectly complements the Reflowduino or Reflowduino32 boards for reflow applications.
 
-Better yet, all of this is completely open-source for all to enjoy, including EAGLE PCB files, Arduino IDE example code, sample Android app for Bluetooth control, and a full tutorial on how to modify a toaster oven to start cookin’!
+[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%20Module%20Ortho%20View.jpg]]
 
-To order any of the above boards, please [visit my website](https://www.botletics.com/products/). Your orders support what I do best, which is creating and sharing cool projects like this with everyone!  :)
+## Project Ideology
+Since I'm a firm believer of great online resources having learned everything on my own aside from my Mechanical Engineering degree, I'm sharing all of this as completely open-source for everyone to enjoy, including EAGLE PCB files, Arduino IDE example code, sample Android app for Bluetooth control, and full tutorials on how to modify a toaster oven to start cookin’!
+
+That being said, I do offer these boards for sale [on my website](https://www.botletics.com/products/). Each order helps me out a little bit in creating and sharing new projects with everyone! :)
 
 **Safety Disclaimer:** If you are a beginner in electronics or don't have the proper experience to work with mains voltage, I would suggest that you either don't mess with it, consult a professional, or keep learning until you're proficient enough! I am not liable for any mishaps that may occur due to misuse of the Reflowduino or its associated components or electrical system (including mains power). Take all safety precautions as necessary, such as gloves and certified safety glasses. Moreover, it is not recommended that you use the same appliance to reflow PCB's and also to cook food for consumption, which may result in food poisoning, especially with leaded solder. You are fully responsible for your actions, and perform them at your own risk!
 
@@ -54,8 +57,6 @@ The Reflowduino comes in two varieties, the Reflowduino Basic which doesn’t in
 The Solid-State Sidekick Relay Module ("Sidekick" for short) is a solid-state relay module that allows for quick and easy control of almost any AC appliance, including toaster ovens, hot plates, AC lighting, and motors. Simply plug the appliance into the Sidekick, plug the Sidekick into the wall with the included C13 power cable, and connect the two relay input wires to the Reflowduino. The low-voltage relay input makes the Sidekick microcontroller-friendly for use with any 3.3V or 5V microcontroller, so it will definitely work with other projects as well!
 
 You can [order a Sidekick relay module here](https://www.botletics.com/products/sidekick) on my website.
-
-[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%20Module%20Ortho%20View.jpg]]
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%20Annotated%20Picture.JPG]]
 
