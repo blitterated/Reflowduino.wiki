@@ -24,7 +24,7 @@ To make it super easy to control practically any high-power AC appliance I also 
 ## Project Ideology
 Since I'm a firm believer of great online resources having learned everything on my own aside from my Mechanical Engineering degree, I'm sharing all of this as completely open-source for everyone to enjoy, including EAGLE PCB files, Arduino IDE example code, sample Android app for Bluetooth control, and full tutorials on how to modify a toaster oven to start cookin’!
 
-That being said, I do offer these boards for sale [on my website](https://www.botletics.com/products/). Each order helps me out a little bit in creating and sharing new projects with everyone! :)
+That being said, I do offer [these boards for sale on my website](https://www.botletics.com/products/). Each order helps me out a little bit in creating and sharing new projects with everyone! :)
 
 **Safety Disclaimer:** If you are a beginner in electronics or don't have the proper experience to work with mains voltage, I would suggest that you either don't mess with it, consult a professional, or keep learning until you're proficient enough! I am not liable for any mishaps that may occur due to misuse of the Reflowduino or its associated components or electrical system (including mains power). Take all safety precautions as necessary, such as gloves and certified safety glasses. Moreover, it is not recommended that you use the same appliance to reflow PCB's and also to cook food for consumption, which may result in food poisoning, especially with leaded solder. You are fully responsible for your actions, and perform them at your own risk!
 
