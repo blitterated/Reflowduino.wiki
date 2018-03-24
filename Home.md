@@ -5,7 +5,7 @@ The Reflowduino is an entire do-it-yourself (DIY) reflow ecosystem of boards. Th
 
 Although it is more or less retired due to a lack of user demand, there's another version, the Reflowduino Pro board which is just the Reflowduino Basic but with an added solid-state relay on-board:
 
-[[https://github.com/botletics/Reflowduino/blob/master/Media/Right%20Ortho%20View%201.jpg]]
+[[https://github.com/botletics/Reflowduino/blob/master/Media/Right%20Ortho%20View.jpg]]
 
 With the onset of the ESP32 craze I also created an ESP32 "backpack" module that plugs into [this common "DOIT" ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) to give it convenient thermocouple and relay interface for easy reflow control while still communicating over Bluetooth Low Energy, but this time using the ESP32's built-in Bluetooth.
 
