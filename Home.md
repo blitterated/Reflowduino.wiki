@@ -1,9 +1,17 @@
 ## Overview
-The Reflowduino is an all-in-one Arduino-compatible controller board that can easily transform a toaster oven into a reliable reflow oven! It sports a versatile ATmega32u4 microprocessor with micro USB programming interface, an integrated MAX31855 K-type thermocouple interface with noise filtering, Bluetooth Low Energy (BLE 4.0) for easy pairing with a mobile device, LiPo battery charging and status indication, an optional solid-state relay, and buzzer for playing your favorite melodies. Better yet, all of this is completely open-source for all to enjoy, including EAGLE PCB files, Arduino IDE example code, sample Android app for Bluetooth control, and a full tutorial on how to modify a toaster oven to start cookin’!
+The Reflowduino is an entire do-it-yourself (DIY) reflow ecosystem of boards. The classic Reflowduino board is an all-in-one Arduino-compatible controller board that can easily transform a toaster oven into a reliable reflow oven! It sports a versatile ATmega32u4 microprocessor with micro USB programming interface, an integrated MAX31855 K-type thermocouple interface with noise filtering, Bluetooth Low Energy (BLE 4.0) for easy pairing with a mobile device, LiPo battery charging and status indication, and buzzer for playing your favorite melodies.
+
+[[https://github.com/botletics/Reflowduino/blob/master/Media/Basic%20Ortho%20View.jpg]]
+
+Although it is more or less retired due to a lack of user demand, there's another version, the Reflowduino Pro board which is just the Reflowduino Basic but with an added solid-state relay on-board:
+
+[[https://github.com/botletics/Reflowduino/blob/master/Media/Right%20Ortho%20View%201.jpg]]
 
 With the onset of the ESP32 craze I also created an ESP32 "backpack" module that plugs into [this common "DOIT" ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) to give it convenient thermocouple and relay interface for easy reflow control while still communicating over Bluetooth Low Energy, but this time using the ESP32's built-in Bluetooth.
 
 [[https://github.com/botletics/Reflowduino/blob/master/Media/Reflowduino32%20Board%20on%20DOIT%20ESP32.jpg]]
+
+Better yet, all of this is completely open-source for all to enjoy, including EAGLE PCB files, Arduino IDE example code, sample Android app for Bluetooth control, and a full tutorial on how to modify a toaster oven to start cookin’!
 
 [Order your own Reflowduino here](https://www.botletics.com/products/reflowduino) or a [complete reflow control kit here](https://www.botletics.com/products/reflow-control-kit)!
 
