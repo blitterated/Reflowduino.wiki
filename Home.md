@@ -54,8 +54,6 @@ The Reflowduino comes in two varieties, the Reflowduino Basic which doesn’t in
 ## Sidekick Tech Specs
 The Solid-State Sidekick Relay Module ("Sidekick" for short) is a solid-state relay module that allows for quick and easy control of almost any AC appliance, including toaster ovens, hot plates, AC lighting, and motors. Simply plug the appliance into the Sidekick, plug the Sidekick into the wall with the included C13 power cable, and connect the two relay input wires to the Reflowduino. The low-voltage relay input makes the Sidekick microcontroller-friendly for use with any 3.3V or 5V microcontroller, so it will definitely work with other projects as well!
 
-You can [order a Sidekick relay module here](https://www.botletics.com/products/sidekick) on my website.
-
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%20Annotated%20Picture.JPG]]
 
 - **Relay control voltage:** 3-15VDC, perfect for any 3.3V or 5V microcontrollers! Note: the Sidekick uses the same solid-state relay that is on the Reflowduino Pro and a screw terminal allows for easy and secure connection of the two control wires.
