@@ -68,7 +68,7 @@ You can [order a Sidekick relay module here](https://www.botletics.com/products/
 ## Reflowduino32 Tech Specs
 The Reflowduino32 is an add-on module that gives the [DOIT ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) thermocouple and relay interfacing for easy reflow control. Currently it's only designed for the DOIT ESP32 dev board but if you happen to find another board with the same pinouts and 1-inch header spacing then please let me know because that should work too!
 
-[[PICTURE HERE]]
+[[]]
 
-- **Thermocouple Interface:** Like the Reflowduino board the Reflowduino32 also has a MAX31855 K-type thermocouple IC on-board and a screw terminal provides convenient and secure connection of a thermocouple.
+- **Thermocouple Interface:** Like the Reflowduino board the Reflowduino32 also has a MAX31855 K-type thermocouple IC on-board and a screw terminal provides convenient and secure connection of a K-type thermocouple (included in any Reflowduino32 purchase).
 - **Relay Interface** - The second screw terminal provides an interface to a relay module (like the Sidekick) to switch the relay on and off with the ESP32 to control the reflow apparatus (toaster oven, etc). The default relay input voltage is 3.3V (works great with the Sidekick) but this can be configured to the USB voltage (~5V) for relays that don't accept such low control voltages.
