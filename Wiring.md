@@ -7,7 +7,7 @@ Please note that this control scheme is exactly the same for hot plates. For the
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflowduino%20Basic%20Wiring.JPG]]
 
-Since the Reflowduino Pro already has a solid-state relay on-board, you have one less piece to worry about:
+Since the Reflowduino Pro already has a solid-state relay on-board, you have one less piece to worry about but the fact that there are no easy plug-in connectors means you'll have to do some soldering:
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Reflowduino%20Pro%20Wiring.JPG]]
 
@@ -15,7 +15,7 @@ Perhaps the easiest way of controlling the appliance is with the Sidekick relay 
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Basic%20%2B%20Sidekick%20Wiring.jpg]]
 
-Alternatively, you can use an ESP32 dev board with the Reflowduino32 backpack module and Sidekick:
+Just as simple is to use a DOIT ESP32 dev board with the Reflowduino32 backpack module and Sidekick:
 
 [[https://github.com/botletics/Reflowduino/blob/master/Media/Reflowduino32%20%2B%20Sidekick%20Wiring.jpg]]
 
