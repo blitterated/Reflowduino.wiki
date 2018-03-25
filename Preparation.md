@@ -7,11 +7,10 @@ You will need the following parts to turn a toaster oven into a PCB reflow oven:
 **OR**
 - [Reflowduino Basic](https://www.tindie.com/products/botletics/reflowduino-ultimate-bluetooth-reflow-controller/) + [Sidekick relay module](https://www.tindie.com/products/botletics/high-power-solid-state-sidekick-relay-module/) (comes with thick power cable)
 **OR**
-- [DOIT ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) + [Reflowduino32 Backpack Module](https://www.tindie.com/products/botletics/reflowduino32-esp32-reflow-control-backpack/)
+- [DOIT ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) + [Reflowduino32 Backpack Module](https://www.tindie.com/products/botletics/reflowduino32-esp32-reflow-control-backpack/) + [Sidekick relay module](https://www.tindie.com/products/botletics/high-power-solid-state-sidekick-relay-module/)
 
 **AND**
 
-- [Sidekick relay module](https://www.tindie.com/products/botletics/high-power-solid-state-sidekick-relay-module/)
 - [K-type thermocouple](https://www.adafruit.com/product/270) (included with the Reflowduino or Reflowduino32)
 - Controller power source. For Reflowduino: LiPo battery, 5V micro USB (from a laptop or adapter), or both! For Reflowduino32: Micro USB or external voltage on VIN and GND pins.
 - [Toaster Oven](https://www.amazon.com/Toaster-Ovens-Toasters-Small-Appliances/b?ie=UTF8&node=289937) **OR** hot plate (toaster preferred). For higher-end builds you can use a convection toaster oven.
