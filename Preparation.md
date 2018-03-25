@@ -33,10 +33,10 @@ The following itmes are needed only if you want to do lots of customization to y
 
 Below is a description of each item in more detail.
 ### Reflowduino Board
-The easiest way to get started is to use the Reflowduino Basic along with the Solid-State Sidekick, which integrates the solid-state relay and the receptacles for easy connection! An alternative is the Reflowduino Pro which has a solid-state relay mounted in a single board, which would allow you to customize a bit more since you do the wiring yourself.
+An easy way to get started is to use the Reflowduino Basic along with the Solid-State Sidekick, which integrates the solid-state relay and the receptacles for easy connection! An alternative is the Reflowduino Pro which has a solid-state relay mounted in a single board, which would allow you to customize a bit more since you do the wiring yourself.
 
 ### ESP32 + Reflowduino32 Backpack
-Another alternative is to use the ESP32 dev board along with the Reflowduino32 backpack module which simply plugs into the ESP32 dev board. The core functionalities of using the ESP32 are practically the same as the traditional Reflowduino method except that this method uses the built-in Bluetooth Low Energy feature of the ESP32, which is pretty neat! (I suppose you could also make a WiFi version as well)
+Another equally-simple alternative is to use the ESP32 dev board along with the Reflowduino32 backpack module which simply plugs into the ESP32 dev board. The core functionalities of using the ESP32 are practically the same as the traditional Reflowduino method except that this method uses the built-in Bluetooth Low Energy feature of the ESP32, which is pretty neat! (I suppose you could also make a WiFi version as well)
 
 
 
