@@ -19,7 +19,7 @@ You will need the following parts to turn a toaster oven into a PCB reflow oven:
 - Optional: something to hold the thermocouple down, like a scrap PCB. This may yield more accurate readings.
 - Optional (for Reflowduino): a laptop to collect and graph data in real time!
 
-The following itmes are needed only if you want to do lots of customization to your reflow oven build (not needed in most cases):
+The following items are needed only if you want to do lots of customization to your reflow oven build (not needed in most cases):
 - Screwdriver (for taking the toaster oven apart)
 - Wire cutters and pliers
 - Soldering iron and solder
