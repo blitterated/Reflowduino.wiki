@@ -8,5 +8,5 @@ Here is a list of improvements, new features, or add-ons that I am envisioning w
 - Fritzing library
 
 ## Known Issues
-- Sometimes the Android app will have a runtime error when clicking the "START" button to initiate the reflow process. The user then has to restart the app
+- Sometimes the Android app will have a runtime error when clicking the "START" button to initiate the reflow process. The user then has to close and restart the app
 - Eventually the graph freezes the app due to overloading with data points. This happened at around 700s with data points every 2s (around 350 data points or so), which is more than adequate for any reflow job. A possible solution would be to discard intermediate data points along the way as the graph becomes larger and larger
