@@ -1,3 +1,5 @@
+**NOTE:** The Reflowduino Pro has been retired and is no longer available for sale but this wiki still documents it. Please use the Reflowduino (Basic) or ESP32 and Reflowduino32 backpack module.
+
 ## Parts List
 You will need the following parts to turn a toaster oven into a PCB reflow oven:
 
