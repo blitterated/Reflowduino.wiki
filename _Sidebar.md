@@ -25,8 +25,6 @@
 
 [[Reflowduino Demo]]
 
-[[ESP32 Reflowduino32 Demo]]
-
 [[Windows 10 BLE]]
 
 # Improvements
