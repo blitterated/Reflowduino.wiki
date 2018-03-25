@@ -6,7 +6,9 @@ You will need the following parts to turn a toaster oven into a PCB reflow oven:
 - [Reflowduino Basic](https://www.tindie.com/products/botletics/reflowduino-ultimate-bluetooth-reflow-controller/) + [Sidekick relay module](https://www.tindie.com/products/botletics/high-power-solid-state-sidekick-relay-module/)
 **OR**
 - [DOIT ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) + [Reflowduino32 Backpack Module](https://www.tindie.com/products/botletics/reflowduino32-esp32-reflow-control-backpack/)
+
 **AND**
+
 - [Sidekick relay module](https://www.tindie.com/products/botletics/high-power-solid-state-sidekick-relay-module/)
 - K-type thermocouple (included with the Reflowduino or Reflowduino32)
 - Controller power source. For Reflowduino: LiPo battery, 5V micro USB (from a laptop or adapter), or both! For Reflowduino32: Micro USB or external voltage on VIN and GND pins.
