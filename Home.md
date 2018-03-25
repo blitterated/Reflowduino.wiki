@@ -63,7 +63,7 @@ The Solid-State Sidekick Relay Module ("Sidekick" for short) is a solid-state re
 - **Power switch:** The module has a power switch that shuts off or enables the whole shebang.
 
 ## Reflowduino32 Tech Specs
-The Reflowduino32 is an add-on module that gives the [DOIT ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) thermocouple and relay interfacing for easy reflow control. Currently it's only designed for the DOIT ESP32 dev board but if you happen to find another board with the same pinouts and 1-inch header spacing then please let me know because that should work too!
+The Reflowduino32 is an add-on module that gives the [DOIT ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32)  thermocouple and relay interfacing for easy reflow control. Currently it's only designed for the DOIT ESP32 dev board but if you happen to find another board with the same pinouts and 1-inch header spacing then please let me know because that should work too!
 
 [[]]
 
