@@ -102,3 +102,4 @@ You're ready to go! Connect your phone to the Reflowduino and start cooking! Che
 - [Video of the setup and operation](https://www.youtube.com/watch?v=OXjTNS_xO2s)
 - [Video at the end of the reflow process](https://youtu.be/5gSx9lT3iEM)
 - [Video of the Sidekick relay module setup](https://youtu.be/cAFZDh8O1gA)
+- [Video of ESP32 and Reflowduino32 reflow demo](https://youtu.be/mjZxNjlEuvw)
