@@ -39,7 +39,7 @@ An easy way to get started is to use the Reflowduino Basic along with the Solid-
 ### ESP32 + Reflowduino32 Backpack
 Another equally-simple alternative is to use the ESP32 dev board along with the Reflowduino32 backpack module which simply plugs into the ESP32 dev board. The core functionalities of using the ESP32 are practically the same as the traditional Reflowduino method except that this method uses the built-in Bluetooth Low Energy feature of the ESP32, which is pretty neat! (I suppose you could also make a WiFi version as well)
 
-
+A quick note on the ESP32 dev board: The dev board I chose was the "DOIT" ESP32 dev board because it seems to be readily available and widely used. However, if another ESP32 board has the same pinouts and pin spacing it should work as well. If you find such an alternative please let me know so I can tell others!
 
 ### Thermocouple
 The thermocouple measures the temperature inside the oven (yes, very hot!) and needs to be a K-type thermocouple.
