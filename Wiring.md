@@ -15,6 +15,10 @@ Perhaps the easiest way of controlling the appliance is with the Sidekick relay 
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Basic%20%2B%20Sidekick%20Wiring.jpg]]
 
+Alternatively, you can use an ESP32 dev board with the Reflowduino32 backpack module and Sidekick:
+
+[[https://github.com/botletics/Reflowduino/blob/master/Media/Reflowduino32%20%2B%20Sidekick%20Wiring.jpg]]
+
 **IMPORTANT DISCLAIMER:** Again, if you don't know what you're doing, please do not attempt this! All actions are are you own risk. It is not recommended to use this setup for extended usage and this was used for demonstration purposes only! If you attempt this project please solder the wires and use proper insulation and take proper safety precautions like certified safety glasses and gloves. Never adjust wiring with the power cord plugged in!
 
 ## Wiring
