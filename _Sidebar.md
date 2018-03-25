@@ -3,6 +3,8 @@
 
 [[Pinouts]]
 
+[[Reflowduino32 Pinouts]]
+
 [[Assembly]]
 
 # Reflow Oven Tutorial
