@@ -1,3 +1,5 @@
+**NOTE:** The following instructions are only needed for the ESP32 + Reflowduino32 method! If you are using the traditional Reflowduino board you can ignore this.
+
 The ESP32 is a bit different from traditional Arduino-compatible boards in that you can't just add it in the boards manager and have it working right away. Fortunately the setup isn't hard but it warrants its own section on how to do this as it might be a bit tricky for some people.
 
 For more information about the ESP32 and its Bluetooth functionalities, please see my [ESP32 BLE + Android + Arduino IDE tutorial](https://www.instructables.com/id/ESP32-BLE-Android-App-Arduino-IDE-AWESOME/)!
