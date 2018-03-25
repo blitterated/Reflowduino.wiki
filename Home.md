@@ -68,4 +68,4 @@ The Reflowduino32 is an add-on module that gives the [DOIT ESP32 development boa
 [[]]
 
 - **Thermocouple Interface:** Like the Reflowduino board the Reflowduino32 also has a MAX31855 K-type thermocouple IC on-board and a screw terminal provides convenient and secure connection of a K-type thermocouple (included in any Reflowduino32 purchase).
-- **Relay Interface** - The second screw terminal provides an interface to a relay module (like the Sidekick) to switch the relay on and off with the ESP32 to control the reflow apparatus (toaster oven, etc). The default relay input voltage is 3.3V (works great with the Sidekick) but this can be configured to the USB voltage (~5V) for relays that don't accept such low control voltages.
+- **Relay Interface** - The second screw terminal provides an interface to a relay module (like the Sidekick) to switch the relay on and off with the ESP32 to control the reflow apparatus (toaster oven, etc). The default relay input voltage is 3.3V (works great with the Sidekick) but this can be configured to the VIN voltage (~5V with only USB connected) for relays that don't accept such low control voltages.
