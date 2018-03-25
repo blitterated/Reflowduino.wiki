@@ -1,10 +1,23 @@
 ## Parts List
 You will need the following parts to turn a toaster oven into a PCB reflow oven:
-- Reflowduino Pro **OR** Reflowduino Basic + relay (which could be the Sidekick relay module)
-- K-type thermocouple (included with the Reflowduino)
-- Optional: something to hold the thermocouple down, like a scrap PCB
-- Reflowduino power source: LiPo battery, 5V micro USB (from a laptop or adapter), or both!
-- Toaster Oven **OR** hot plate
+-------
+- Reflowduino Pro
+**OR**
+- [Reflowduino Basic](https://www.tindie.com/products/botletics/reflowduino-ultimate-bluetooth-reflow-controller/) + [Sidekick relay module](https://www.tindie.com/products/botletics/high-power-solid-state-sidekick-relay-module/)
+**OR**
+- [DOIT ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) + [Reflowduino32 Backpack Module](https://www.tindie.com/products/botletics/reflowduino32-esp32-reflow-control-backpack/)
+-------
+**AND**
+- [Sidekick relay module](https://www.tindie.com/products/botletics/high-power-solid-state-sidekick-relay-module/)
+- K-type thermocouple (included with the Reflowduino or Reflowduino32)
+- Controller power source. For Reflowduino: LiPo battery, 5V micro USB (from a laptop or adapter), or both! For Reflowduino32: Micro USB or external voltage on VIN and GND pins.
+- Toaster Oven **OR** hot plate (toaster preferred)
+- Small flat head screwdriver (for the screw terminals)
+- Smartphone or Bluetooth-enabled device. For now, the app is only for Android. Maybe you all can help me develop apps for other platforms!
+- Optional: something to hold the thermocouple down, like a scrap PCB. This may yield more accurate readings.
+- Optional (for Reflowduino): a laptop to collect and graph data in real time!
+
+The following itmes are needed only if you want to do lots of customization to your reflow oven build (not needed in most cases):
 - Screwdriver (for taking the toaster oven apart)
 - Wire cutters and pliers
 - Soldering iron and solder
@@ -13,14 +26,17 @@ You will need the following parts to turn a toaster oven into a PCB reflow oven:
 - Optional drill and drill bit to make a hole for the thermocouple
 - Safety glasses (stay safe, we're dealing with mains voltages here!)
 - Gloves (the sheet metal of toaster ovens can be sharp and ridden with screws poking out everywhere!)
-- Smartphone or Bluetooth-enabled device. For now, the app is only for Android. Maybe you all can help me develop apps for other platforms!
-- Optional: a laptop to collect and graph data in real time!
 
 **Safety Disclaimer:** If you are a beginner in electronics or don't have the proper experience to work with mains voltage, I would suggest that you either don't mess with it, consult a professional, or keep learning until you're proficient enough! I am not liable for any mishaps that may occur due to misuse of the Reflowduino PCB's or its associated components and electrical system (including mains power, breaker panels, etc). Take all safety precautions as necessary. Moreover, it is not recommended that you use the same appliance to reflow PCB's as to cook food for consumption. This may result in food poisoning, especially if you use leaded solder for your PCB's. You are fully responsible for your actions, and perform them at your own risk!
 
 Below is a description of each item in more detail.
 ### Reflowduino Board
 The easiest way to get started is to use the Reflowduino Basic along with the Solid-State Sidekick, which integrates the solid-state relay and the receptacles for easy connection! An alternative is the Reflowduino Pro which has a solid-state relay mounted in a single board, which would allow you to customize a bit more since you do the wiring yourself.
+
+### ESP32 + Reflowduino32 Backpack
+Another alternative is to use the ESP32 dev board along with the Reflowduino32 backpack module which simply plugs into the ESP32 dev board. The core functionalities of using the ESP32 are practically the same as the traditional Reflowduino method except that this method uses the built-in Bluetooth Low Energy feature of the ESP32, which is pretty neat! (I suppose you could also make a WiFi version as well)
+
+
 
 ### Thermocouple
 The thermocouple measures the temperature inside the oven (yes, very hot!) and needs to be a K-type thermocouple.
