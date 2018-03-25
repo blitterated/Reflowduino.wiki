@@ -49,14 +49,14 @@ turn the cook setting to "Bake" (which means top and bottom filaments will be on
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Middle%20Knob.jpg]]
 
-and max out the timer!
+and turn the timer knob to "Stay on":
 
-[[https://github.com/botletics/Reflowdiuno/blob/master/Media/Toaster%20Bottom%20Knob.jpg]]
+[[https://github.com/botletics/Reflowduino/blob/master/Media/Toaster%20Bottom%20Knob.jpg]]
 
 This works because in this setting the toaster will always be on if you plug it directly into the wall and the Reflowduino will just be allowing it turn on or remain off. If this is going to be permanent, glue the knobs if you need to!
 
 #### The Hard Way
-If the "click-click-click" of the timer annoys the daylights out of you or if you would like to fit all the electronics inside the oven and retrofit the knobs with space-age controls, feel free to take the oven apart. If you go this route you might also want to drill a hole for the thermocouple to be routed to the inside the oven. Anyway, let's take a look!
+If you feel adventurous and are itching to take apart the toaster oven in the name of science, more power to you! Anyway, let's take a look!
 
 Here's how my toaster oven looks like on when placed up-side-down on the table:
 
