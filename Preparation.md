@@ -12,7 +12,7 @@ You will need the following parts to turn a toaster oven into a PCB reflow oven:
 - [Sidekick relay module](https://www.tindie.com/products/botletics/high-power-solid-state-sidekick-relay-module/)
 - [K-type thermocouple](https://www.adafruit.com/product/270) (included with the Reflowduino or Reflowduino32)
 - Controller power source. For Reflowduino: LiPo battery, 5V micro USB (from a laptop or adapter), or both! For Reflowduino32: Micro USB or external voltage on VIN and GND pins.
-- Toaster Oven **OR** hot plate (toaster preferred)
+- [Toaster Oven](https://www.amazon.com/Toaster-Ovens-Toasters-Small-Appliances/b?ie=UTF8&node=289937) **OR** hot plate (toaster preferred). For higher-end builds you can use a convection toaster oven.
 - Small flat head screwdriver (for the screw terminals)
 - Smartphone or Bluetooth-enabled device. For now, the app is only for Android. Maybe you all can help me develop apps for other platforms!
 - Optional: something to hold the thermocouple down, like a scrap PCB. This may yield more accurate readings.
