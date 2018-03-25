@@ -18,4 +18,4 @@ In order to check if the ESP32 installation went well, go to File / Examples / E
 
 [[https://github.com/botletics/Reflowduino/blob/master/Media/Arduino%20IDE%20ESP32%20BLE%20Examples.png]]
 
-Now that Arduino IDE is all set up, test if it's really working by opening the Blink example under File -> Examples -> 01.Basics -> Blink and change all instances of "LED_BUILTIN" to "2" (the default GPIO number that controls the LED on the DOIT ESP32 dev board). After uploading the sketch you should see the blue LED blinking every second. Now you're ready to upload the Reflowduino32 demo sketch as described in the next section!
+Now that Arduino IDE is all set up, test if it's really working by opening the Blink example under File -> Examples -> 01.Basics -> Blink and change all instances of "LED_BUILTIN" to "2" (the default GPIO number that controls the LED on the DOIT ESP32 dev board). After uploading the sketch you should see the blue LED blinking every second. Now you're ready to upload the Reflowduino32 demo sketch as described in a subsequent section!
