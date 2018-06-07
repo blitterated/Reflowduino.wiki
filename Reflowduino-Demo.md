@@ -26,6 +26,52 @@ The ATmega32u4 can be used as an HID (human interface device) such as a mouse or
 - Open the Android app (NOT on your PC!), connect to Bluetooth, and when you press "START" on the mobile app the Reflowduino should begin typing in the time and temperature values into Excel on your PC! [Here is a demo video](https://youtu.be/Ssjjycr2yo0) showing this in action. NOTE: Make sure you're in Excel when you press "START" otherwise it can't enter the data and you might see random things happen because it will simulate pressing Tab and Enter!
 - Once you press "STOP" it will stop inputting data into Excel
 
+## Controlling Reflow Without the App
+If you simply want to send commands via serial (like the serial monitor) to control the process without using the Android app, you're free to do so! Simply comment out the Bluetooth code section:
+
+`// Check for an incoming command. If nothing was sent, return to loop()
+  if (BT.available() < 1) return;
+
+  request = BT.read();  // Read request
+//  Serial.print("REQUEST: "); Serial.println(request); // DEBUG
+
+  if (request == startReflow) { // Command from app to start reflow process
+    justStarted = true;
+    reflow = true; // Reflow started!
+    t_start = millis(); // Record the start time
+    timer = millis(); // Timer for logging data points
+    Serial.println("<-- ***Reflow process started!"); // Left arrow means it received a command
+  }
+  else if (request == stopReflow) { // Command to stop reflow process
+    digitalWrite(relay, LOW); // Turn off appliance and set flag to stop PID control
+    reflow = false;
+    Serial.println("<-- ***Reflow process aborted!");
+  }
+  // Add you own functions here and have fun with it!`
+
+and uncomment the section right below it:
+
+`// Alternatively, read commands from the serial monitor
+  char serialByte;
+  
+  if (Serial.available() > 0) {
+    serialByte = Serial.read();
+  }
+  if (serialByte == startReflow) {
+    justStarted = true;
+    reflow = true; // Reflow started!
+    t_start = millis(); // Record the start time
+    timer = millis(); // Timer for logging data points
+    Serial.println("<-- ***Reflow process started!"); // Left arrow means it received a command
+  }
+  else if (serialByte == stopReflow) { // Command to stop reflow process
+    digitalWrite(relay, LOW); // Turn off appliance and set flag to stop PID control
+    reflow = false;
+    Serial.println("<-- ***Reflow process aborted!");
+  }`
+
+Then you can send the letter 'A' in the serial monitor to start the reflow process, and the letter 'S' to stop the reflow!
+
 ## Functionality Test Code
 For example code to test the features individually, please see the following sketches. Note that for the Reflowduino32 everything is more or less tested already with the demo sketch so I didn't bother breaking up the individual features with their own sketches.
 - [Thermocouple Test](https://github.com/botletics/Reflowdiuno/tree/master/Example%20Code/Thermocouple_Test)
