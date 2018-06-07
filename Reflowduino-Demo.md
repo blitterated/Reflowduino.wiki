@@ -29,46 +29,46 @@ The ATmega32u4 can be used as an HID (human interface device) such as a mouse or
 ## Controlling Reflow Without the App
 If you simply want to send commands via serial (like the serial monitor) to control the process without using the Android app, you're free to do so! Simply comment out the Bluetooth code section:
 
-`// Check for an incoming command. If nothing was sent, return to loop()
-  if (BT.available() < 1) return;
+> // Check for an incoming command. If nothing was sent, return to loop()
+>   if (BT.available() < 1) return;
 
-  request = BT.read();  // Read request
-//  Serial.print("REQUEST: "); Serial.println(request); // DEBUG
+>   request = BT.read();  // Read request
+> //  Serial.print("REQUEST: "); Serial.println(request); // DEBUG
 
-  if (request == startReflow) { // Command from app to start reflow process
-    justStarted = true;
-    reflow = true; // Reflow started!
-    t_start = millis(); // Record the start time
-    timer = millis(); // Timer for logging data points
-    Serial.println("<-- ***Reflow process started!"); // Left arrow means it received a command
-  }
-  else if (request == stopReflow) { // Command to stop reflow process
-    digitalWrite(relay, LOW); // Turn off appliance and set flag to stop PID control
-    reflow = false;
-    Serial.println("<-- ***Reflow process aborted!");
-  }
-  // Add you own functions here and have fun with it!`
+>   if (request == startReflow) { // Command from app to start reflow process
+>     justStarted = true;
+>     reflow = true; // Reflow started!
+>     t_start = millis(); // Record the start time
+>     timer = millis(); // Timer for logging data points
+>     Serial.println("<-- ***Reflow process started!"); // Left arrow means it received a command
+>   }
+>   else if (request == stopReflow) { // Command to stop reflow process
+>     digitalWrite(relay, LOW); // Turn off appliance and set flag to stop PID control
+>     reflow = false;
+>     Serial.println("<-- ***Reflow process aborted!");
+>   }
+>   // Add you own functions here and have fun with it!
 
 and uncomment the section right below it:
 
-`// Alternatively, read commands from the serial monitor
-  char serialByte;
-  
-  if (Serial.available() > 0) {
-    serialByte = Serial.read();
-  }
-  if (serialByte == startReflow) {
-    justStarted = true;
-    reflow = true; // Reflow started!
-    t_start = millis(); // Record the start time
-    timer = millis(); // Timer for logging data points
-    Serial.println("<-- ***Reflow process started!"); // Left arrow means it received a command
-  }
-  else if (serialByte == stopReflow) { // Command to stop reflow process
-    digitalWrite(relay, LOW); // Turn off appliance and set flag to stop PID control
-    reflow = false;
-    Serial.println("<-- ***Reflow process aborted!");
-  }`
+> // Alternatively, read commands from the serial monitor
+>   char serialByte;
+>   
+>   if (Serial.available() > 0) {
+>     serialByte = Serial.read();
+>   }
+>   if (serialByte == startReflow) {
+>     justStarted = true;
+>     reflow = true; // Reflow started!
+>     t_start = millis(); // Record the start time
+>     timer = millis(); // Timer for logging data points
+>     Serial.println("<-- ***Reflow process started!"); // Left arrow means it received a command
+>   }
+>   else if (serialByte == stopReflow) { // Command to stop reflow process
+>     digitalWrite(relay, LOW); // Turn off appliance and set flag to stop PID control
+>     reflow = false;
+>     Serial.println("<-- ***Reflow process aborted!");
+>   }
 
 Then you can send the letter 'A' in the serial monitor to start the reflow process, and the letter 'S' to stop the reflow!
 
