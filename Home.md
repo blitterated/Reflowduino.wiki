@@ -36,6 +36,8 @@ To make it super easy to control practically any high-power AC appliance I also 
 
 [[https://github.com/botletics/Reflowdiuno/blob/master/Media/Sidekick%20Module%20Ortho%20View.jpg]]
 
+In case you want to order your own PCBs, here's the [OSH Park project link](https://oshpark.com/shared_projects/zdZE72iv)
+
 ## Reflowduino Tech Specs
 The Reflowduino comes in two varieties, the Reflowduino Basic which doesn’t include a solid-state relay (think Arduino Uno form factor), and Reflowduino Pro, which has a solid-state relay already mounted on-board. Below are some quick technical specifications for the Reflowduino:
 
