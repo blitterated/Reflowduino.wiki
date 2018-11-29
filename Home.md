@@ -17,6 +17,8 @@ The classic Reflowduino board is an all-in-one Arduino-compatible controller boa
 
 [[https://github.com/botletics/Reflowduino/blob/master/Media/Basic%20Ortho%20View.jpg]]
 
+In case you want to order your own boards, [here's the shared OSH Park project link](https://oshpark.com/shared_projects/qe8rtpDb)
+
 ### Reflowduino Pro
 Although it is more or less retired due to a lack of user demand, there's another version, the Reflowduino Pro board which is just the Reflowduino Basic but with an added solid-state relay on-board:
 
@@ -26,6 +28,8 @@ Although it is more or less retired due to a lack of user demand, there's anothe
 With the onset of the ESP32 craze I also created an ESP32 "backpack" module that plugs into [this common "DOIT" ESP32 development board](https://www.amazon.com/Docreate-Development-Bluetooth-Ultra-Low-Consumption/dp/B0754DT83W/ref=sr_1_3?ie=UTF8&qid=1521924528&sr=8-3&keywords=esp32) to give it convenient thermocouple and relay interface for easy reflow control while still communicating over Bluetooth Low Energy, but this time using the ESP32's built-in Bluetooth.
 
 [[https://github.com/botletics/Reflowduino/blob/master/Media/Reflowduino32%20Board%20on%20DOIT%20ESP32.jpg]]
+
+You can also order this from OSH Park with [from project link](https://oshpark.com/shared_projects/fgb6orv2)
 
 ### Sidekick Relay Module
 To make it super easy to control practically any high-power AC appliance I also designed a high-power solid-state relay module which I fondly dubbed the "Sidekick" because it perfectly complements the Reflowduino or Reflowduino32 boards for reflow applications.
